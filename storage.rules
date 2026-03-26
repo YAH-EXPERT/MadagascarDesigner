@@ -1,0 +1,14 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /attachments/{allPaths=**} {
+      // Allow anyone to upload, but only if the file is an image or PDF and less than 5MB
+      allow write: if request.resource.size < 5 * 1024 * 1024
+                   && (request.resource.contentType.matches('image/.*') || request.resource.contentType == 'application/pdf');
+      
+      // Allow read access to authenticated users (e.g. admins)
+      // In a real app, you'd restrict this further
+      allow read: if request.auth != null;
+    }
+  }
+}

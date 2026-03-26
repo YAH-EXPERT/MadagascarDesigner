@@ -1,0 +1,212 @@
+import { useState, useEffect } from 'react';
+import { motion, AnimatePresence } from 'motion/react';
+import { Layout, Building2, Home as HomeIcon, Map as MapIcon, TreePine, ArrowRight, Eye, Loader2 } from 'lucide-react';
+import { Link } from 'react-router-dom';
+import { clsx, type ClassValue } from 'clsx';
+import { twMerge } from 'tailwind-merge';
+import { collection, getDocs, query, orderBy } from 'firebase/firestore';
+import { db } from '../firebase';
+
+function cn(...inputs: ClassValue[]) {
+  return twMerge(clsx(inputs));
+}
+
+const categories = [
+  { id: 'all', label: 'Tous les projets', icon: Layout },
+  { id: 'architecture', label: 'Architecture', icon: Building2 },
+  { id: 'interieur', label: 'Intérieur', icon: HomeIcon },
+  { id: 'urbain', label: 'Urbain', icon: MapIcon },
+  { id: 'paysage', label: 'Paysage', icon: TreePine },
+];
+
+const initialProjects = [
+  {
+    id: '1',
+    title: "Villa Horizon",
+    category: "architecture",
+    image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=800",
+    location: "Antananarivo",
+    year: "2023"
+  },
+  {
+    id: '2',
+    title: "Résidence Emerald",
+    category: "architecture",
+    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=800",
+    location: "Nosy Be",
+    year: "2024"
+  },
+  {
+    id: '3',
+    title: "Penthouse Modern",
+    category: "interieur",
+    image: "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=800",
+    location: "Antananarivo",
+    year: "2023"
+  },
+  {
+    id: '4',
+    title: "Parc Urbain Central",
+    category: "urbain",
+    image: "https://images.unsplash.com/photo-1449156001437-3a1442737a31?auto=format&fit=crop&q=80&w=800",
+    location: "Tamatave",
+    year: "2022"
+  },
+  {
+    id: '5',
+    title: "Jardin Zen Villa",
+    category: "paysage",
+    image: "https://images.unsplash.com/photo-1558904541-efa8c1965f1e?auto=format&fit=crop&q=80&w=800",
+    location: "Antsirabe",
+    year: "2023"
+  },
+  {
+    id: '6',
+    title: "Showroom Design",
+    category: "interieur",
+    image: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&q=80&w=800",
+    location: "Antananarivo",
+    year: "2024"
+  }
+];
+
+export default function Portfolio() {
+  const [filter, setFilter] = useState('all');
+  const [projects, setProjects] = useState<any[]>([]);
+  const [loading, setLoading] = useState(true);
+
+  useEffect(() => {
+    const fetchProjects = async () => {
+      try {
+        const q = query(collection(db, 'portfolio'), orderBy('createdAt', 'desc'));
+        const querySnapshot = await getDocs(q);
+        const fetchedProjects = querySnapshot.docs.map(doc => ({
+          id: doc.id,
+          ...doc.data()
+        }));
+        
+        if (fetchedProjects.length > 0) {
+          setProjects(fetchedProjects);
+        } else {
+          setProjects(initialProjects);
+        }
+      } catch (error) {
+        console.error("Error fetching projects:", error);
+        setProjects(initialProjects);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchProjects();
+  }, []);
+
+  const filteredProjects = filter === 'all' 
+    ? projects 
+    : projects.filter(p => p.category === filter);
+
+  return (
+    <div className="pt-32 pb-24 px-6 bg-brand-light min-h-screen">
+      <div className="max-w-7xl mx-auto">
+        <div className="text-center mb-16" id="portfolio-hero">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+          >
+            <h1 className="text-4xl md:text-6xl font-display font-bold text-brand-dark mb-6">Notre <span className="text-brand-green">Portfolio</span></h1>
+            <p className="text-gray-600 max-w-2xl mx-auto text-lg">Une sélection de nos réalisations les plus marquantes à travers Madagascar.</p>
+          </motion.div>
+        </div>
+
+        {/* Filters */}
+        <div className="flex flex-wrap items-center justify-center gap-4 mb-16">
+          {categories.map((cat) => (
+            <button
+              key={cat.id}
+              onClick={() => setFilter(cat.id)}
+              className={cn(
+                "flex items-center gap-2 px-6 py-3 rounded-full font-bold text-sm transition-all",
+                filter === cat.id 
+                  ? "bg-brand-dark text-white shadow-xl shadow-brand-dark/20" 
+                  : "bg-white text-gray-500 hover:bg-brand-green/10 hover:text-brand-green"
+              )}
+            >
+              <cat.icon size={18} />
+              {cat.label}
+            </button>
+          ))}
+        </div>
+
+        {/* Grid */}
+        {loading ? (
+          <div className="flex justify-center items-center py-20">
+            <Loader2 className="w-12 h-12 text-brand-green animate-spin" />
+          </div>
+        ) : (
+          <motion.div 
+            layout
+            className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+          >
+            <AnimatePresence mode="popLayout">
+              {filteredProjects.map((project) => (
+                <motion.div
+                  key={project.id}
+                  layout
+                  initial={{ opacity: 0, scale: 0.9 }}
+                  animate={{ opacity: 1, scale: 1 }}
+                  exit={{ opacity: 0, scale: 0.9 }}
+                  transition={{ duration: 0.4 }}
+                  className="group relative h-[450px] rounded-[40px] overflow-hidden shadow-2xl bg-brand-dark"
+                >
+                  <img 
+                    src={project.image} 
+                    alt={project.title} 
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80 group-hover:opacity-100"
+                    referrerPolicy="no-referrer"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-brand-dark via-brand-dark/20 to-transparent opacity-60 group-hover:opacity-40 transition-opacity"></div>
+                  
+                  <div className="absolute inset-0 p-8 flex flex-col justify-end translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
+                    <div className="flex items-center justify-between mb-4">
+                      <span className="px-4 py-1.5 bg-brand-green text-brand-dark rounded-full text-[10px] font-bold uppercase tracking-widest">
+                        {categories.find(c => c.id === project.category)?.label || project.category}
+                      </span>
+                      <span className="text-white/60 text-xs font-bold">{project.year}</span>
+                    </div>
+                    <h3 className="text-3xl font-display font-bold text-white mb-2 group-hover:text-brand-green transition-colors">
+                      {project.title}
+                    </h3>
+                    <p className="text-white/60 text-sm mb-6 flex items-center gap-2">
+                      <MapIcon size={14} className="text-brand-green" />
+                      {project.location}, Madagascar
+                    </p>
+                    
+                    <div className="flex items-center gap-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500 delay-100">
+                      <button className="flex-1 bg-white text-brand-dark py-3 rounded-2xl font-bold text-sm flex items-center justify-center gap-2 hover:bg-brand-green transition-colors">
+                        <Eye size={18} /> Voir le projet
+                      </button>
+                      <button className="w-12 h-12 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl flex items-center justify-center text-white hover:bg-brand-green hover:text-brand-dark transition-all">
+                        <ArrowRight size={20} />
+                      </button>
+                    </div>
+                  </div>
+                </motion.div>
+              ))}
+            </AnimatePresence>
+          </motion.div>
+        )}
+
+        {/* CTA */}
+        <div className="mt-24 text-center">
+          <p className="text-gray-500 font-bold uppercase tracking-widest text-sm mb-8">Vous avez un projet en tête ?</p>
+          <Link 
+            to="/devis" 
+            className="inline-flex items-center gap-3 bg-brand-green text-brand-dark px-12 py-5 rounded-full font-bold text-lg hover:bg-brand-dark hover:text-white transition-all shadow-2xl shadow-brand-green/20"
+          >
+            Commencez votre projet <ArrowRight size={20} />
+          </Link>
+        </div>
+      </div>
+    </div>
+  );
+}
