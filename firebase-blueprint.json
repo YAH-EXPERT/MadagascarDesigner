@@ -64,6 +64,8 @@
         "location": { "type": "string", "description": "Lieu du projet." },
         "year": { "type": "string", "description": "Année de réalisation." },
         "description": { "type": "string", "description": "Description détaillée du projet." },
+        "gallery": { "type": "array", "items": { "type": "string" }, "description": "Images de rendus du projet." },
+        "plans": { "type": "array", "items": { "type": "string" }, "description": "Images des plans du projet." },
         "createdAt": { "type": "string", "format": "date-time", "description": "Date d'ajout." }
       },
       "required": ["title", "category", "image", "location", "year", "createdAt"]

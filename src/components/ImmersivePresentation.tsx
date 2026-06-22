@@ -19,76 +19,111 @@ const steps: Step[] = [
     path: '/',
     elementId: 'hero',
     title: 'Bienvenue chez MADAGASCAR DESIGNER',
-    text: "Bienvenue dans l'univers d'exception de MADAGASCAR DESIGNER. Je suis votre guide privé. Notre cabinet d'architecture et de design sublime vos visions les plus ambitieuses en chefs-d'œuvre durables et élégants."
+    text: "Bonjour et bienvenue. Je suis l'assistante professionnelle de Madagascar Designer. Laissez-moi vous guider à travers notre univers."
   },
   {
     id: 'philosophy',
     path: '/',
-    elementId: 'services',
-    title: 'Notre Philosophie',
-    text: "Notre approche repose sur l'harmonie parfaite entre l'esthétique contemporaine, l'innovation technique et le respect de l'environnement. Chaque projet est une signature unique, pensée pour sublimer votre quotidien."
+    elementId: 'conviction',
+    title: 'Notre Vision',
+    text: "Notre conviction est simple : chaque projet est le rêve de toute une vie. Nous mettons une touche humaine et passionnée dans tout ce que nous créons pour vous."
   },
   {
-    id: 'services',
+    id: 'madesign',
     path: '/services',
     elementId: 'services-hero',
-    title: 'Nos Services Experts',
-    text: "Découvrons à présent nos services. De la conception architecturale à la décoration d'intérieur, en passant par l'aménagement paysager, nous vous offrons un accompagnement sur-mesure et clé en main."
+    title: 'Architecture & Design',
+    text: "Découvrons ce que nous pouvons faire pour vous. De la première esquisse à l'aménagement final, nous vous accompagnons pas à pas pour que votre maison idéale prenne vie."
   },
   {
-    id: '3d-modeling',
+    id: 'vtm',
     path: '/services',
     elementId: '3d',
-    title: 'La Magie de la 3D',
-    text: "Grâce à notre expertise en modélisation 3D et en rendus photoréalistes, vous avez le privilège de visiter virtuellement votre futur espace et d'en apprécier chaque détail avant même le début des travaux."
+    title: 'Immersion Totale en 3D',
+    text: "C'est notre grande spécialité. Avant même de construire, notre magie de la 3D à seulement 8000 Ariary le mètre carré vous permet de visiter votre futur espace. Vous vous y croirez déjà."
   },
   {
-    id: 'portfolio',
+    id: 'ic',
+    path: '/architecture-cle-en-main',
+    elementId: 'turnkey-hero',
+    title: 'Construction Clé en Main',
+    text: "Nous ne faisons pas que dessiner. Nous proposons la construction clé en main. Nous gérons absolument tout votre chantier avec une exigence absolue sur la qualité des détails."
+  },
+  {
+    id: 'pavage',
+    path: '/pavage',
+    elementId: 'pavage-hero',
+    title: 'Pavage Auto-Bloquant',
+    text: "Mettez en valeur votre extérieur avec notre collection spéciale de pavage auto-bloquant. Plus de vingt modèles au choix avec toutes les spécificités : piéton, poids lourds, et un vaste éventail de styles et de couleurs d'une résistance exceptionnelle."
+  },
+  {
+    id: 'tech-ai',
+    path: '/b2b',
+    elementId: 'b2b-hero',
+    title: 'Expertise B2B',
+    text: "Pour nos clients professionnels, nous créons des environnements d'affaires, des commerces et des identités visuelles qui attirent et rassurent vos propres clients."
+  },
+  {
+    id: 'vfx',
     path: '/portfolio',
     elementId: 'portfolio-hero',
     title: 'Nos Réalisations',
-    text: "Voici notre portfolio. Explorez nos réalisations prestigieuses : villas contemporaines, espaces commerciaux innovants et résidences de luxe. Chaque image témoigne de notre exigence et de notre passion pour le design."
+    text: "Nos créations parleront toujours mieux que moi. Regardez comment nous transformons les idées de nos clients en de véritables œuvres architecturales à travers Madagascar."
   },
   {
     id: 'real-estate',
     path: '/immobilier',
     elementId: 'real-estate-hero',
     title: 'Pôle Immobilier',
-    text: "Notre pôle immobilier vous ouvre les portes de biens d'exception à Madagascar. Nous sélectionnons rigoureusement des propriétés alliant potentiel d'investissement, prestige et emplacements privilégiés."
-  },
-  {
-    id: 'b2b',
-    path: '/b2b',
-    elementId: 'b2b-hero',
-    title: 'Solutions pour Professionnels',
-    text: "Pour les entreprises, MADAGASCAR DESIGNER déploie des solutions B2B stratégiques. Nous concevons des espaces de travail ergonomiques et des concepts commerciaux qui renforcent votre image de marque."
-  },
-  {
-    id: 'client-space',
-    path: '/espace-client',
-    elementId: 'client-space-hero',
-    title: 'Votre Espace Privilège',
-    text: "La transparence est au cœur de notre relation. Via votre Espace Client sécurisé, suivez l'avancement de votre chantier en temps réel, consultez vos documents et échangez directement avec nos équipes."
+    text: "Vous cherchez encore la perle rare ? Nous sommes aussi là pour vous dénicher des terrains d'exception et sécuriser vos investissements immobiliers futurs."
   },
   {
     id: 'quote',
     path: '/devis',
     elementId: 'quote-hero',
-    title: 'Concrétisons Votre Projet',
-    text: "Prêt à donner vie à votre rêve ? Notre formulaire de devis est le point de départ de notre collaboration. Détaillez vos attentes, et nos experts vous proposeront une étude personnalisée."
+    title: 'Parlons de Votre Projet',
+    text: "Chaque grand projet débute par un simple échange. Dites-nous ce dont vous rêvez, et préparons ensemble un devis 100% sur mesure."
   },
   {
     id: 'contact',
     path: '/',
     elementId: 'contact',
-    title: 'À Très Bientôt',
-    text: "Merci d'avoir suivi cette visite guidée. Chez MADAGASCAR DESIGNER, votre rêve devient réalité. N'hésitez pas à nous contacter pour toute question. À très bientôt !"
+    title: 'Je Suis À Votre Écoute',
+    text: "Vous l'avez compris : de l'idée fondatrice jusqu'à la remise des clés, nous gérons tout. Contactez-nous dès maintenant, je serai ravie de vous répondre personnellement pour donner vie à votre projet sous la vision d'excellence de notre fondateur YAH."
   }
 ];
 
 interface ImmersivePresentationProps {
   onClose: () => void;
 }
+
+const slowScrollTo = (targetY: number, duration: number = 2000): Promise<void> => {
+  const startY = window.pageYOffset || window.scrollY;
+  const change = targetY - startY;
+  const startTime = performance.now();
+
+  return new Promise<void>((resolve) => {
+    function animate(currentTime: number) {
+      const elapsed = currentTime - startTime;
+      const progress = Math.min(elapsed / duration, 1);
+      
+      // Luxurious Cubic ease-in-out easing function
+      const easing = progress < 0.5
+        ? 4 * progress * progress * progress
+        : 1 - Math.pow(-2 * progress + 2, 3) / 2;
+
+      window.scrollTo(0, startY + change * easing);
+
+      if (elapsed < duration) {
+        requestAnimationFrame(animate);
+      } else {
+        window.scrollTo(0, targetY);
+        resolve();
+      }
+    }
+    requestAnimationFrame(animate);
+  });
+};
 
 export default function ImmersivePresentation({ onClose }: ImmersivePresentationProps) {
   const [currentStep, setCurrentStep] = useState(0);
@@ -98,12 +133,13 @@ export default function ImmersivePresentation({ onClose }: ImmersivePresentation
   const [isMuted, setIsMuted] = useState(false);
   const [isMinimized, setIsMinimized] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [hasQuotaError, setHasQuotaError] = useState(false);
   const activeStepRef = useRef(currentStep);
   const isPlayingRef = useRef(isPlaying);
   const navigate = useNavigate();
   const location = useLocation();
 
-  // Auto-minimize panel after 5 seconds
+  // Auto-minimize panel after 5 seconds to keep the app fluid
   useEffect(() => {
     setIsMinimized(false);
     const timer = setTimeout(() => {
@@ -153,145 +189,192 @@ export default function ImmersivePresentation({ onClose }: ImmersivePresentation
     lastPlayedStepRef.current = stepIndex;
     const step = steps[stepIndex];
 
-    // Navigate to the correct page if not already there
-    if (location.pathname !== step.path) {
-      navigate(step.path);
-      // Wait for the page to render before scrolling - 1.5s to be safe with AnimatePresence
-      await new Promise(resolve => setTimeout(resolve, 1500));
-    } else {
-      // Small delay to let the user see the current step's title before scrolling
-      await new Promise(resolve => setTimeout(resolve, 300));
-    }
-
-    // Scroll to element if specified, with retries
-    const scrollToTarget = async (id: string, retries = 5): Promise<boolean> => {
-      for (let i = 0; i < retries; i++) {
-        const element = document.getElementById(id);
-        if (element) {
-          // Calculate offset to account for the pinned control panel at the top
-          const headerOffset = 100; 
-          const elementPosition = element.getBoundingClientRect().top;
-          const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-
-          window.scrollTo({
-            top: offsetPosition,
-            behavior: 'smooth'
-          });
-          return true;
+    const executeStep = async () => {
+      // Create a promise for scrolling to the correct section
+      const scrollPromise = (async () => {
+        if (location.pathname !== step.path) {
+          navigate(step.path);
+          // Wait for the page to render so element can be accurately found
+          await new Promise(resolve => setTimeout(resolve, 300));
         }
-        await new Promise(resolve => setTimeout(resolve, 300));
-      }
-      return false;
-    };
 
-    if (step.elementId) {
-      const success = await scrollToTarget(step.elementId);
-      if (!success) {
-        console.warn(`Element with ID ${step.elementId} not found after retries.`);
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }
-    } else {
-      // If no elementId, scroll to a meaningful part of the page (just below the header)
-      window.scrollTo({ top: 100, behavior: 'smooth' });
-    }
+        const scrollToTarget = async (id: string, retries = 10): Promise<boolean> => {
+          for (let i = 0; i < retries; i++) {
+            const element = document.getElementById(id);
+            if (element) {
+              const headerOffset = 100;
+              const elementPosition = element.getBoundingClientRect().top;
+              const offsetPosition = Math.max(0, elementPosition + window.pageYOffset - headerOffset);
 
-    // Small message/delay before starting audio
-    setIsAudioLoading(true);
-    setError(null);
-    // Give user a moment to see the section before audio starts
-    await new Promise(resolve => setTimeout(resolve, 1200));
-    
-    try {
-      const audioUrl = await generateSpeech(step.text, 'Kore');
-      
-      // Check if this step is still the active one after the async call
+              // 2nd presentation uses a slower majestic scroll speed (3200ms) as requested by the user
+              const isSecondPresentation = step.id === 'philosophy';
+              const scrollDuration = isSecondPresentation ? 3200 : 1800;
+
+              await slowScrollTo(offsetPosition, scrollDuration);
+              // Wait for smooth scrolling to visually finish for precise reading start
+              await new Promise(resolve => setTimeout(resolve, 300));
+              return true;
+            }
+            await new Promise(resolve => setTimeout(resolve, 100));
+          }
+          return false;
+        };
+
+        if (step.elementId) {
+          const success = await scrollToTarget(step.elementId);
+          if (!success) {
+            console.warn(`Element with ID ${step.elementId} not found after retries.`);
+            await slowScrollTo(0, 1500);
+            await new Promise(resolve => setTimeout(resolve, 350));
+          }
+        } else {
+          await slowScrollTo(100, 1500);
+          await new Promise(resolve => setTimeout(resolve, 350));
+        }
+      })();
+
+      // Create a promise for generating the audio (while scrolling)
+      const audioPromise = (async () => {
+        let url = "browser-tts-fallback";
+        if (navigator.onLine && !hasQuotaError) {
+          try {
+            url = await generateSpeech(step.text, 'Kore');
+            if (url === "browser-tts-fallback") {
+              setHasQuotaError(true);
+            }
+          } catch (e: any) {
+            setHasQuotaError(true);
+            console.warn("Gemini TTS failed for presentation, using browser fallback", e);
+          }
+        }
+        return url;
+      })();
+
+      setIsAudioLoading(true);
+      setError(null);
+
+      // Wait for both scrolling and audio fetching to complete
+      const [, audioUrl] = await Promise.all([scrollPromise, audioPromise]);
+
+      // Check if this step is still the active one before proceeding
       if (activeStepRef.current !== stepIndex) {
         return;
       }
 
-      // Handle browser TTS fallback
-      if (audioUrl === "browser-tts-fallback") {
-        if (window.speechSynthesis) {
-          const utterance = new SpeechSynthesisUtterance(step.text);
-          utterance.lang = 'fr-FR';
-          utterance.rate = 0.9;
+      setIsAudioLoading(false);
+
+      try {
+        if (audioUrl === "browser-tts-fallback") {
+          if (window.speechSynthesis) {
+            window.speechSynthesis.cancel();
+            const utterance = new SpeechSynthesisUtterance(step.text);
+            const voices = window.speechSynthesis.getVoices();
+            const preferredVoices = ['Hortense', 'Audrey', 'Amélie', 'Google français', 'Aurelie', 'Margot', 'Denise'];
+            const frVoices = voices.filter(v => v.lang.startsWith('fr'));
+            const selectedVoice = frVoices.find(v => preferredVoices.some(p => v.name.includes(p))) || 
+                                frVoices.find(v => v.name.includes('Premium') || v.name.includes('Natural') || v.name.includes('Female')) || 
+                                frVoices[0];
+
+            if (selectedVoice) {
+              utterance.voice = selectedVoice;
+            }
+
+            utterance.lang = 'fr-FR';
+            utterance.rate = 1.0; // Normal conversational speed
+            utterance.pitch = 1.0;
+            utterance.volume = isMuted ? 0 : 1.0;
+
+            utterance.onend = () => {
+              if (activeStepRef.current === stepIndex && isPlayingRef.current) {
+                setTimeout(() => {
+                  setCurrentStep(prev => prev + 1);
+                }, 500); 
+              }
+            };
+
+            utterance.onerror = (e) => {
+               console.warn("Speech synthesis error", e);
+               if (activeStepRef.current === stepIndex && isPlayingRef.current) {
+                  setTimeout(() => {
+                    setCurrentStep(prev => prev + 1);
+                  }, 3000); 
+               }
+            };
+
+            if (isPlayingRef.current) {
+              window.speechSynthesis.speak(utterance);
+            }
+          } else {
+            // Fallback if no speech synthesis
+            if (activeStepRef.current === stepIndex && isPlayingRef.current) {
+              setTimeout(() => {
+                if (activeStepRef.current === stepIndex && isPlayingRef.current) {
+                  setCurrentStep(prev => prev + 1);
+                }
+              }, 4000);
+            }
+          }
+        } else {
+          const newAudio = new Audio(audioUrl);
+          newAudio.playbackRate = 1.0; // Ensure normal speed
+          newAudio.muted = isMuted;
+          setAudio(newAudio);
           
-          utterance.onend = () => {
+          newAudio.onended = () => {
             if (activeStepRef.current === stepIndex && isPlayingRef.current) {
               setTimeout(() => {
                 setCurrentStep(prev => prev + 1);
-              }, 1500);
+              }, 500); 
             }
           };
 
           if (isPlayingRef.current) {
-            window.speechSynthesis.speak(utterance);
+            const playPromise = newAudio.play();
+            if (playPromise !== undefined) {
+              try {
+                await playPromise;
+                // Pre-fetch next step audio in background
+                if (stepIndex + 1 < steps.length && !hasQuotaError) {
+                  generateSpeech(steps[stepIndex + 1].text, 'Kore').catch(() => {});
+                }
+              } catch (error: any) {
+                if (error.name === 'AbortError') {
+                  console.log("Playback interrupted (expected during step change)");
+                } else {
+                  throw error;
+                }
+              }
+            }
           }
-          setIsAudioLoading(false);
-          return;
-        } else {
-          throw new Error("QUOTA_EXCEEDED");
         }
-      }
+      } catch (err: any) {
+        console.error("Presentation playback/audio error:", err);
+        
+        const isQuotaError = err?.message?.includes('429') || err?.message?.includes('RESOURCE_EXHAUSTED') || err?.message === 'QUOTA_EXCEEDED';
+        
+        if (isQuotaError) {
+          setError(null);
+          console.warn("Audio indisponible (quota atteint). Lecture du texte en cours... (fallback silencieux)");
+        } else {
+          setError(null);
+          console.warn("Une erreur est survenue lors du chargement de l'audio. (fallback silencieux)");
+        }
 
-      const newAudio = new Audio(audioUrl);
-      newAudio.muted = isMuted;
-      setAudio(newAudio);
-      
-      newAudio.onended = () => {
         if (activeStepRef.current === stepIndex && isPlayingRef.current) {
           setTimeout(() => {
-            setCurrentStep(prev => prev + 1);
-          }, 1500);
+            if (activeStepRef.current === stepIndex && isPlayingRef.current) {
+              setCurrentStep(prev => prev + 1);
+            }
+          }, 4000);
         }
-      };
-
-      if (isPlayingRef.current) {
-        const playPromise = newAudio.play();
-        if (playPromise !== undefined) {
-          try {
-            await playPromise;
-            // Pre-fetch next step audio in background
-            if (stepIndex + 1 < steps.length) {
-              generateSpeech(steps[stepIndex + 1].text, 'Kore').catch(() => {});
-            }
-          } catch (error: any) {
-            if (error.name === 'AbortError') {
-              console.log("Playback interrupted (expected during step change)");
-            } else {
-              throw error;
-            }
-          }
+      } finally {
+        if (activeStepRef.current === stepIndex) {
+          setIsAudioLoading(false);
         }
       }
-    } catch (err: any) {
-      console.error("Presentation error:", err);
-      
-      const isQuotaError = err?.message?.includes('429') || err?.message?.includes('RESOURCE_EXHAUSTED') || err?.message === 'QUOTA_EXCEEDED';
-      
-      if (isQuotaError) {
-        setError("Audio indisponible (quota atteint). Lecture du texte en cours...");
-      } else {
-        setError("Une erreur est survenue lors du chargement de l'audio.");
-      }
-
-      // Fallback: wait based on text length and move to next step
-      if (activeStepRef.current === stepIndex && isPlayingRef.current) {
-        // Calculate reading time: ~200ms per word, minimum 4s
-        const wordCount = step.text.split(' ').length;
-        const readingTime = Math.max(4000, wordCount * 250);
-        
-        setTimeout(() => {
-          if (activeStepRef.current === stepIndex && isPlayingRef.current) {
-            setCurrentStep(prev => prev + 1);
-          }
-        }, readingTime);
-      }
-    } finally {
-      if (activeStepRef.current === stepIndex) {
-        setIsAudioLoading(false);
-      }
-    }
+    };
+    
+    executeStep();
   }, [onClose, isMuted, location.pathname, navigate]);
 
   useEffect(() => {

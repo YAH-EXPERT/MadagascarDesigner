@@ -1,79 +1,56 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { MapPin, Ruler, DollarSign, Search, Filter, Home as HomeIcon, Map as MapIcon, ArrowRight, Phone, Mail, CheckCircle2 } from 'lucide-react';
+import { MapPin, Ruler, DollarSign, Search, Filter, Home as HomeIcon, Map as MapIcon, ArrowRight, Phone, Mail, CheckCircle2, Loader2 } from 'lucide-react';
 import { clsx, type ClassValue } from 'clsx';
 import { twMerge } from 'tailwind-merge';
+import { collection, query, orderBy, getDocs } from 'firebase/firestore';
+import { db } from '../firebase';
+import localTerrains from '../data/terrains.json';
 
 function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-const properties = [
-  {
-    id: 1,
-    title: "Terrain Panoramique",
-    type: "terrain",
-    location: "Ambohibao",
-    price: 450000000,
-    surface: 1200,
-    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
-    features: ["Vue imprenable", "Accès facile", "Titre foncier", "Eau & Électricité"]
-  },
-  {
-    id: 2,
-    title: "Villa Contemporaine",
-    type: "maison",
-    location: "Ivato",
-    price: 1200000000,
-    surface: 450,
-    image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&q=80&w=800",
-    features: ["Piscine à débordement", "Domotique", "Sécurité 24/7", "Jardin paysagé"]
-  },
-  {
-    id: 3,
-    title: "Terrain Industriel",
-    type: "terrain",
-    location: "Ankorondrano",
-    price: 2500000000,
-    surface: 5000,
-    image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800",
-    features: ["Zone stratégique", "Grande surface", "Viabilisé", "Proche port"]
-  },
-  {
-    id: 4,
-    title: "Résidence de Luxe",
-    type: "maison",
-    location: "Nosy Be",
-    price: 3500000000,
-    surface: 800,
-    image: "https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&q=80&w=800",
-    features: ["Accès plage", "Spa privé", "Héliport", "Design exclusif"]
-  },
-  {
-    id: 5,
-    title: "Terrain Résidentiel",
-    type: "terrain",
-    location: "Sabotsy Namehana",
-    price: 150000000,
-    surface: 600,
-    image: "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
-    features: ["Quartier calme", "Prêt à bâtir", "Clôturé", "Proche commerces"]
-  },
-  {
-    id: 6,
-    title: "Maison de Charme",
-    type: "maison",
-    location: "Antsirabe",
-    price: 550000000,
-    surface: 300,
-    image: "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&q=80&w=800",
-    features: ["Style colonial", "Grand jardin", "Cheminée", "Rénové"]
-  }
-];
+interface RealEstateItem {
+  id: string;
+  title: string;
+  type: string;
+  location: string;
+  price: number;
+  surface: number;
+  image: string;
+  features: string[];
+}
 
 export default function RealEstate() {
+  const [properties, setProperties] = useState<RealEstateItem[]>([]);
+  const [loading, setLoading] = useState(true);
   const [filter, setFilter] = useState('all');
   const [search, setSearch] = useState('');
+
+  useEffect(() => {
+    const fetchProperties = async () => {
+      try {
+        const q = query(collection(db, 'realestates'), orderBy('createdAt', 'desc'));
+        const querySnapshot = await getDocs(q);
+        const data = querySnapshot.docs.map(doc => ({
+          id: doc.id,
+          ...doc.data()
+        })) as RealEstateItem[];
+        
+        // Merge with local terrains
+        setProperties([...data, ...localTerrains]);
+      } catch (err) {
+        console.error('Erreur lors du chargement des biens immobiliers', err);
+        // Fallback to local terrains if Firebase fails
+        setProperties(localTerrains);
+      } finally {
+        setLoading(false);
+      }
+    };
+    fetchProperties();
+  }, []);
+
 
   const filteredProperties = properties.filter(p => {
     const matchesFilter = filter === 'all' || p.type === filter;
@@ -139,9 +116,15 @@ export default function RealEstate() {
         </div>
 
         {/* Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <AnimatePresence mode="popLayout">
-            {filteredProperties.map((property) => (
+        {loading ? (
+          <div className="flex flex-col items-center justify-center py-20">
+            <Loader2 className="w-12 h-12 text-brand-green animate-spin mb-4" />
+            <p className="text-zinc-500 font-bold uppercase tracking-widest text-sm">Chargement des biens...</p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <AnimatePresence mode="popLayout">
+              {filteredProperties.map((property) => (
               <motion.div
                 key={property.id}
                 layout
@@ -151,11 +134,10 @@ export default function RealEstate() {
                 className="group bg-white rounded-[40px] overflow-hidden shadow-2xl border border-black/5 flex flex-col"
               >
                 <div className="relative h-72 overflow-hidden">
-                  <img 
-                    src={property.image} 
+                  <img loading="lazy"
+                    src={property.image || undefined} 
                     alt={property.title} 
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
-                    referrerPolicy="no-referrer"
+                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
                   <div className="absolute top-6 left-6">
                     <span className="px-5 py-2 bg-brand-dark/80 backdrop-blur-md text-brand-green rounded-full text-[10px] font-bold uppercase tracking-widest">
@@ -220,10 +202,11 @@ export default function RealEstate() {
               </motion.div>
             ))}
           </AnimatePresence>
-        </div>
+          </div>
+        )}
 
         {/* No Results */}
-        {filteredProperties.length === 0 && (
+        {!loading && filteredProperties.length === 0 && (
           <div className="text-center py-24">
             <div className="w-20 h-20 bg-brand-light rounded-full flex items-center justify-center mx-auto mb-6">
               <Search size={32} className="text-gray-300" />
@@ -249,11 +232,10 @@ export default function RealEstate() {
               </button>
             </div>
             <div className="w-full md:w-1/3 aspect-square rounded-3xl overflow-hidden shadow-2xl rotate-3">
-              <img 
-                src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&q=80&w=800" 
+              <img loading="lazy"
+                src="https://i.pinimg.com/736x/60/59/99/605999a3def1d14ac467e689458c54a3.jpg"
                 alt="Real Estate Agent" 
                 className="w-full h-full object-cover"
-                referrerPolicy="no-referrer"
               />
             </div>
           </div>

@@ -2,8 +2,7 @@ import React, { useState, useRef } from 'react';
 import { useSiteConfig, ImageOverride } from '../contexts/SiteConfigContext';
 import { motion, AnimatePresence } from 'motion/react';
 import { Edit2, Trash2, Save, X, Upload, Plus, Replace } from 'lucide-react';
-import { ref, uploadBytes, getDownloadURL } from 'firebase/storage';
-import { storage } from '../firebase';
+import { turboCompressImage, turboUploadFile } from '../utils/turboUpload';
 
 interface SmartImageProps {
   id: string;
@@ -14,7 +13,7 @@ interface SmartImageProps {
 }
 
 export const SmartImage: React.FC<SmartImageProps> = ({ id, src, alt, className, referrerPolicy = "no-referrer" }) => {
-  const { isMDMode, config, updateImageOverride } = useSiteConfig();
+  const { isMDMode, config, updateImageOverride, saveConfig } = useSiteConfig();
   const [menuOpen, setMenuOpen] = useState(false);
   const [isEditing, setIsEditing] = useState(false);
   const [isUploading, setIsUploading] = useState(false);
@@ -39,9 +38,8 @@ export const SmartImage: React.FC<SmartImageProps> = ({ id, src, alt, className,
 
     setIsUploading(true);
     try {
-      const fileRef = ref(storage, `images/${id}_${Date.now()}`);
-      await uploadBytes(fileRef, file);
-      const url = await getDownloadURL(fileRef);
+      const fileToUpload = await turboCompressImage(file, 0.85);
+      const url = await turboUploadFile(fileToUpload, 'images', `${id}_${file.name}`);
       setTempOverride(prev => ({ ...prev, url }));
       setIsEditing(true);
       setMenuOpen(false);
@@ -56,7 +54,7 @@ export const SmartImage: React.FC<SmartImageProps> = ({ id, src, alt, className,
   if (!isMDMode) {
     return (
       <img
-        src={currentSrc}
+        src={currentSrc || undefined}
         alt={alt}
         className={className}
         style={{
@@ -73,7 +71,7 @@ export const SmartImage: React.FC<SmartImageProps> = ({ id, src, alt, className,
     <div className={`relative group cursor-pointer ${className}`}>
       <div className="w-full h-full overflow-hidden rounded-[inherit]">
         <img
-          src={currentSrc}
+          src={currentSrc || undefined}
           alt={alt}
           className="w-full h-full"
           style={{
@@ -100,13 +98,13 @@ export const SmartImage: React.FC<SmartImageProps> = ({ id, src, alt, className,
           <button onClick={() => { fileInputRef.current?.click(); }} className="w-full text-left px-4 py-2 hover:bg-gray-50 rounded-lg flex items-center gap-2 text-sm font-bold text-brand-dark">
             <Plus size={16} /> Ajouter
           </button>
-          <button onClick={() => { updateImageOverride(id, null); setMenuOpen(false); }} className="w-full text-left px-4 py-2 hover:bg-red-50 rounded-lg flex items-center gap-2 text-sm font-bold text-red-600">
+          <button onClick={async () => { updateImageOverride(id, null); await saveConfig(); setMenuOpen(false); }} className="w-full text-left px-4 py-2 hover:bg-red-50 rounded-lg flex items-center gap-2 text-sm font-bold text-red-600">
             <Trash2 size={16} /> Supprimer
           </button>
         </div>
       )}
 
-      <input type="file" ref={fileInputRef} className="hidden" accept="image/*" onChange={handleFileUpload} />
+      <input type="file" ref={fileInputRef} className="hidden" accept="image/*,.heic,.heif,.webp,.svg,.png,.jpg,.jpeg,.gif" onChange={handleFileUpload} />
 
       <AnimatePresence>
         {isEditing && (
@@ -201,7 +199,7 @@ export const SmartImage: React.FC<SmartImageProps> = ({ id, src, alt, className,
                   <label className="block text-xs font-bold uppercase tracking-widest text-gray-400">Aperçu</label>
                   <div className="aspect-video rounded-2xl overflow-hidden border border-gray-200 bg-gray-50 relative">
                     <img
-                      src={tempOverride.url}
+                      src={tempOverride.url || undefined}
                       alt="Preview"
                       className="w-full h-full"
                       style={{
@@ -214,8 +212,9 @@ export const SmartImage: React.FC<SmartImageProps> = ({ id, src, alt, className,
                   </div>
                   <div className="flex gap-4 pt-4">
                     <button
-                      onClick={() => {
+                      onClick={async () => {
                         updateImageOverride(id, tempOverride);
+                        await saveConfig();
                         setIsEditing(false);
                       }}
                       className="flex-1 bg-brand-green text-brand-dark py-4 rounded-2xl font-bold flex items-center justify-center gap-2 hover:bg-brand-dark hover:text-white transition-all"

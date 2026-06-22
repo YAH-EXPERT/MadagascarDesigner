@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useEffect, useState, Suspense, lazy } from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Chatbot from './components/Chatbot';
@@ -8,6 +8,8 @@ import { auth, onAuthStateChanged, FirebaseUser } from './firebase';
 import { AlertCircle, Loader2 } from 'lucide-react';
 import { AnimatePresence, motion } from 'motion/react';
 import { SiteConfigProvider } from './contexts/SiteConfigContext';
+import { cn } from './lib/utils';
+import { turboEngine } from './services/turbo-engine';
 
 // Lazy load pages for better performance
 const Home = lazy(() => import('./pages/Home'));
@@ -18,6 +20,8 @@ const Quote = lazy(() => import('./pages/Quote'));
 const ClientSpace = lazy(() => import('./pages/ClientSpace'));
 const B2B = lazy(() => import('./pages/B2B'));
 const Admin = lazy(() => import('./pages/Admin'));
+const TurnkeyArchitecture = lazy(() => import('./pages/TurnkeyArchitecture'));
+const Pavage = lazy(() => import('./pages/Pavage'));
 
 const ADMIN_EMAIL = "madesign.architect3d@gmail.com";
 
@@ -48,13 +52,24 @@ class ErrorBoundary extends React.Component<{ children: React.ReactNode }, { has
   render() {
     if (this.state.hasError) {
       let errorMessage = "Une erreur est survenue. Veuillez rafraîchir la page.";
+      let isOfflineError = false;
+
       try {
         if (this.state.error && typeof this.state.error.message === 'string') {
-          // Check if it's a JSON string
-          if (this.state.error.message.trim().startsWith('{')) {
-            const parsedError = JSON.parse(this.state.error.message);
+          const msg = this.state.error.message;
+          // Check for Firestore connection errors
+          if (msg.includes("unavailable") || msg.includes("Could not reach Cloud Firestore backend")) {
+            errorMessage = "Impossible de contacter le serveur. Veuillez vérifier votre connexion internet.";
+            isOfflineError = true;
+          }
+          // Check if it's a JSON string from handleFirestoreError
+          else if (msg.trim().startsWith('{')) {
+            const parsedError = JSON.parse(msg);
             if (parsedError.error && parsedError.error.includes("insufficient permissions")) {
               errorMessage = "Vous n'avez pas les permissions nécessaires pour effectuer cette action.";
+            } else if (parsedError.error && (parsedError.error.includes("unavailable") || parsedError.error.includes("offline"))) {
+              errorMessage = "Le service est actuellement hors ligne. Vos données seront synchronisées dès le retour de la connexion.";
+              isOfflineError = true;
             }
           }
         }
@@ -65,16 +80,18 @@ class ErrorBoundary extends React.Component<{ children: React.ReactNode }, { has
       return (
         <div className="min-h-screen flex items-center justify-center bg-brand-light p-6">
           <div className="bg-white p-8 rounded-[32px] shadow-2xl border border-red-100 max-w-md w-full text-center">
-            <div className="w-16 h-16 bg-red-100 rounded-2xl flex items-center justify-center mx-auto mb-6">
-              <AlertCircle className="text-red-600" size={32} />
+            <div className={cn("w-16 h-16 rounded-2xl flex items-center justify-center mx-auto mb-6", isOfflineError ? "bg-amber-100" : "bg-red-100")}>
+              {isOfflineError ? <AlertCircle className="text-amber-600" size={32} /> : <AlertCircle className="text-red-600" size={32} /> }
             </div>
-            <h2 className="text-2xl font-display font-bold text-brand-dark mb-4">Oups !</h2>
+            <h2 className="text-2xl font-display font-bold text-brand-dark mb-4">
+              {isOfflineError ? "Connexion Interrompue" : "Oups !"}
+            </h2>
             <p className="text-gray-600 mb-8">{errorMessage}</p>
             <button
               onClick={() => window.location.reload()}
               className="w-full bg-brand-dark text-white py-4 rounded-2xl font-bold hover:bg-brand-green hover:text-brand-dark transition-all"
             >
-              Réessayer
+              {isOfflineError ? "Réessayer la connexion" : "Réessayer"}
             </button>
           </div>
         </div>
@@ -86,6 +103,13 @@ class ErrorBoundary extends React.Component<{ children: React.ReactNode }, { has
 }
 
 function PageWrapper({ children }: { children: React.ReactNode }) {
+  const location = useLocation();
+
+  useEffect(() => {
+    // Turbo Engine: Track page view automatically
+    turboEngine.trackPageView(location.pathname);
+  }, [location.pathname]);
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -127,6 +151,27 @@ export default function App() {
   const [isPresentationActive, setIsPresentationActive] = useState(false);
 
   useEffect(() => {
+    // Global iOS/Safari audio context unlocker
+    const unlockAudio = () => {
+      if (window.speechSynthesis) {
+        const silentUtterance = new SpeechSynthesisUtterance('');
+        silentUtterance.volume = 0;
+        window.speechSynthesis.speak(silentUtterance);
+      }
+      // Remove listeners once unlocked
+      window.removeEventListener('click', unlockAudio);
+      window.removeEventListener('touchstart', unlockAudio);
+    };
+    window.addEventListener('click', unlockAudio);
+    window.addEventListener('touchstart', unlockAudio);
+    
+    return () => {
+      window.removeEventListener('click', unlockAudio);
+      window.removeEventListener('touchstart', unlockAudio);
+    };
+  }, []);
+
+  useEffect(() => {
     const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
       setUser(currentUser);
       setIsAdmin(currentUser?.email === ADMIN_EMAIL);
@@ -163,6 +208,8 @@ export default function App() {
                         <Route path="/espace-client" element={<PageWrapper><ClientSpace /></PageWrapper>} />
                         <Route path="/b2b" element={<PageWrapper><B2B /></PageWrapper>} />
                         <Route path="/admin" element={<PageWrapper><Admin /></PageWrapper>} />
+                        <Route path="/architecture-cle-en-main" element={<PageWrapper><TurnkeyArchitecture /></PageWrapper>} />
+                        <Route path="/pavage" element={<PageWrapper><Pavage /></PageWrapper>} />
                         <Route path="/contact" element={<PageWrapper><Home /></PageWrapper>} />
                       </Routes>
                     </AnimatePresence>

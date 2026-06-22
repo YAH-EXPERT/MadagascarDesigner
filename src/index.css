@@ -1,7 +1,8 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 @theme {
-  --color-brand-green: #A4C639;
+  --color-brand-green: #C4FF00;
   --color-brand-dark: #1A1A1A;
   --color-brand-gray: #333333;
   --color-brand-light: #F5F5F5;
@@ -19,6 +20,11 @@
     padding: 0;
     position: relative;
     scroll-behavior: smooth;
+  }
+  @media (max-height: 500px) {
+    html {
+      font-size: 14px;
+    }
   }
   body {
     @apply bg-brand-light text-brand-dark font-sans transition-colors duration-1000;
@@ -146,5 +152,3 @@ body.presentation-active {
   animation: sweeping-light 8s infinite linear;
   z-index: 95;
 }
-
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');

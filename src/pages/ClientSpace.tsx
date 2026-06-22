@@ -3,7 +3,7 @@ import { motion } from 'motion/react';
 import { User, FileText, Clock, MessageSquare, Settings, LogOut, Layout, CheckCircle2, AlertCircle, LogIn, Download } from 'lucide-react';
 import { clsx, type ClassValue } from 'clsx';
 import { twMerge } from 'tailwind-merge';
-import { db, auth, signOut, handleFirestoreError, OperationType } from '../firebase';
+import { db, auth, signOut, handleFirestoreError, OperationType, signInWithPopup, googleProvider } from '../firebase';
 import { collection, query, where, onSnapshot } from 'firebase/firestore';
 import { useAuth } from '../App';
 import { Link } from 'react-router-dom';
@@ -61,6 +61,14 @@ export default function ClientSpace() {
     };
   }, [user]);
 
+  const handleLogin = async () => {
+    try {
+      await signInWithPopup(auth, googleProvider);
+    } catch (error) {
+      console.error("Login failed", error);
+    }
+  };
+
   const handleLogout = async () => {
     try {
       await signOut(auth);
@@ -86,12 +94,12 @@ export default function ClientSpace() {
           </div>
           <h2 className="text-3xl font-display font-bold text-brand-dark mb-4">Espace Client</h2>
           <p className="text-gray-500 mb-10">Connectez-vous pour accéder à vos projets, devis et messages personnalisés.</p>
-          <Link
-            to="/devis"
-            className="w-full bg-brand-dark text-white py-4 rounded-full font-bold flex items-center justify-center gap-3 hover:bg-brand-green hover:text-brand-dark transition-all"
+          <button
+            onClick={handleLogin}
+            className="w-full bg-brand-dark text-white py-4 rounded-full font-bold flex items-center justify-center gap-3 hover:bg-brand-green hover:text-brand-dark transition-all cursor-pointer"
           >
-            Se connecter <LogIn size={20} />
-          </Link>
+            Se connecter avec Google <LogIn size={20} />
+          </button>
         </div>
       </div>
     );
@@ -107,7 +115,7 @@ export default function ClientSpace() {
               <div className="flex items-center gap-4 mb-8">
                 <div className="w-16 h-16 bg-brand-green rounded-2xl flex items-center justify-center text-brand-dark font-bold text-2xl overflow-hidden">
                   {user.photoURL ? (
-                    <img src={user.photoURL} alt={user.displayName || ''} className="w-full h-full object-cover" referrerPolicy="no-referrer" />
+                    <img src={user.photoURL || undefined} alt={user.displayName || ''} className="w-full h-full object-cover" referrerPolicy="no-referrer" />
                   ) : (
                     user.displayName?.charAt(0) || 'U'
                   )}

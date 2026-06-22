@@ -19,7 +19,7 @@ const services = [
     title: "Modélisation 3D Photoréaliste",
     description: "Plongez dans votre futur espace grâce à nos rendus 3D ultra-réalistes. Une étape cruciale pour valider vos choix de matériaux, d'éclairage et d'aménagement.",
     icon: Palette,
-    image: "https://images.unsplash.com/photo-1503387762-592dee58c460?auto=format&fit=crop&q=80&w=1200",
+    image: "https://v1-c.pinimg.com/videos/iht/expMp4/8a/03/c9/8a03c9afc19ab1fc8acb67c55c149e6d_720w.mp4",
     benefits: ["Immersion totale", "Validation des matériaux", "Aide à la décision", "Visuels marketing premium"]
   },
   {
@@ -35,7 +35,7 @@ const services = [
     title: "Aménagement Urbain & Territorial",
     description: "Nous concevons des espaces de vie à grande échelle, intégrant les enjeux sociaux, environnementaux et économiques pour des villes plus durables.",
     icon: MapIcon,
-    image: "https://images.unsplash.com/photo-1449156001437-3a1442737a31?auto=format&fit=crop&q=80&w=1200",
+    image: "https://images.unsplash.com/photo-1700689807667-82630348b301?auto=format&fit=crop&q=80&w=1200",
     benefits: ["Vision globale", "Cohérence territoriale", "Développement durable", "Espaces fonctionnels"]
   },
   {
@@ -43,7 +43,7 @@ const services = [
     title: "Paysagisme & Espaces Verts",
     description: "Que ce soit pour un jardin privé ou un parc public, nous créons des environnements naturels qui subliment l'architecture environnante.",
     icon: TreePine,
-    image: "https://images.unsplash.com/photo-1558904541-efa8c1965f1e?auto=format&fit=crop&q=80&w=1200",
+    image: "https://i.pinimg.com/736x/30/53/ba/3053baeae6158ce7407ea349b937eb02.jpg",
     benefits: ["Design végétal sur mesure", "Harmonie avec le bâti", "Biodiversité favorisée", "Entretien optimisé"]
   },
   {
@@ -87,12 +87,23 @@ export default function Services() {
               <div className="w-full lg:w-1/2 relative group overflow-hidden lg:overflow-visible">
                 <div className="absolute -inset-3 bg-brand-green/10 rounded-[40px] -rotate-2 group-hover:rotate-0 transition-transform duration-500"></div>
                 <div className="relative h-[400px] md:h-[500px] rounded-[40px] overflow-hidden shadow-2xl">
-                  <SmartImage 
-                    id={`service-page-${service.id}`}
-                    src={service.image} 
-                    alt={service.title} 
-                    className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
-                  />
+                  {service.image.endsWith('.mp4') ? (
+                    <video
+                      src={service.image}
+                      autoPlay
+                      loop
+                      muted
+                      playsInline
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    />
+                  ) : (
+                    <SmartImage 
+                      id={`service-page-${service.id}`}
+                      src={service.image} 
+                      alt={service.title} 
+                      className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                    />
+                  )}
                   <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/60 via-transparent to-transparent"></div>
                   <div className="absolute bottom-8 left-8">
                     <div className="w-16 h-16 bg-brand-green rounded-2xl flex items-center justify-center shadow-xl">
@@ -120,13 +131,21 @@ export default function Services() {
                     </div>
                   ))}
                 </div>
-                <div className="pt-4">
+                <div className="pt-4 flex flex-wrap gap-4">
                   <Link 
                     to="/devis" 
                     className="inline-flex items-center gap-3 bg-brand-dark text-white px-8 py-4 rounded-full font-bold hover:bg-brand-green hover:text-brand-dark transition-all group"
                   >
                     Demander un devis <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
                   </Link>
+                  {service.id === 'architecture' && (
+                    <Link 
+                      to="/architecture-cle-en-main" 
+                      className="inline-flex items-center gap-3 bg-white text-brand-dark border border-brand-dark/10 px-8 py-4 rounded-full font-bold hover:bg-brand-light transition-all group"
+                    >
+                      Voir les détails <ArrowRight size={20} className="group-hover:translate-x-1 transition-transform" />
+                    </Link>
+                  )}
                 </div>
               </div>
             </motion.div>

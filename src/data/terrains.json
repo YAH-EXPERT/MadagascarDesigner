@@ -1,0 +1,2446 @@
+[
+  {
+    "id": "terrain_1",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 240000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "16 hectares RN2 40 000 AR/m²"
+    ],
+    "description": "16 hectares RN2 40 000 AR/m²"
+  },
+  {
+    "id": "terrain_2",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 25000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "116 hectares RN 2/ 25 000 AR/m²"
+    ],
+    "description": "116 hectares RN 2/ 25 000 AR/m²"
+  },
+  {
+    "id": "terrain_3",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "50 hectares RN2"
+    ],
+    "description": "50 hectares RN2"
+  },
+  {
+    "id": "terrain_4",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 525000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "5 hectares RN5 25 000 AR/m²"
+    ],
+    "description": "5 hectares RN5 25 000 AR/m²"
+  },
+  {
+    "id": "terrain_5",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 6000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "646 hectares RN4 Majunga 6 000 AR/ m²"
+    ],
+    "description": "646 hectares RN4 Majunga 6 000 AR/ m²"
+  },
+  {
+    "id": "terrain_6",
+    "title": "Terrain AMBOHIDRATRIMO",
+    "type": "terrain",
+    "location": "AMBOHIDRATRIMO",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "AMBOHIDRATRIMO : 10 ha, 20 000 Ar le m2, titré et borné"
+    ],
+    "description": "AMBOHIDRATRIMO : 10 ha, 20 000 Ar le m2, titré et borné"
+  },
+  {
+    "id": "terrain_7",
+    "title": "Terrain Ambohibao",
+    "type": "terrain",
+    "location": "Ambohibao",
+    "price": 300000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohibao 7000 M2 à 300 000 Ar/ M² (vendue)"
+    ],
+    "description": "Ambohibao 7000 M2 à 300 000 Ar/ M² (vendue)"
+  },
+  {
+    "id": "terrain_8",
+    "title": "Terrain Ambohimalaza",
+    "type": "terrain",
+    "location": "Ambohimalaza",
+    "price": 12000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohimalaza 4 hectares 4444 à 12 000 Ar m2 titré bornée"
+    ],
+    "description": "Ambohimalaza 4 hectares 4444 à 12 000 Ar m2 titré bornée"
+  },
+  {
+    "id": "terrain_9",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 32000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy Be Bord de mer près d l’aéroport bord de route, 99 Hectares 32 000 Ar/ m²"
+    ],
+    "description": "Nosy Be Bord de mer près d l’aéroport bord de route, 99 Hectares 32 000 Ar/ m²"
+  },
+  {
+    "id": "terrain_10",
+    "title": "Terrain Imeritsiatosika",
+    "type": "terrain",
+    "location": "Imeritsiatosika",
+    "price": 8000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Imeritsiatosika : 14 ha, à 2 Km de l'arrêt bus .8000 Ar/ m² titré borner"
+    ],
+    "description": "Imeritsiatosika : 14 ha, à 2 Km de l'arrêt bus .8000 Ar/ m² titré borner"
+  },
+  {
+    "id": "terrain_11",
+    "title": "Terrain Imeritsiatosika",
+    "type": "terrain",
+    "location": "Imeritsiatosika",
+    "price": 8000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Imeritsiatosika : 22 Ha, à côté du pylône du camp militaire.8000 Ar/ m² titré borner"
+    ],
+    "description": "Imeritsiatosika : 22 Ha, à côté du pylône du camp militaire.8000 Ar/ m² titré borner"
+  },
+  {
+    "id": "terrain_13",
+    "title": "Terrain Ivato",
+    "type": "terrain",
+    "location": "Ivato",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ivato, ambatolampy 1 hectare 200 000 le m²"
+    ],
+    "description": "Ivato, ambatolampy 1 hectare 200 000 le m²"
+  },
+  {
+    "id": "terrain_14",
+    "title": "Terrain Amboanjobe",
+    "type": "terrain",
+    "location": "Amboanjobe",
+    "price": 110000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Amboanjobe quartier résidentiel, 1000 m²/ 110 000 Ar/m² titré borner"
+    ],
+    "description": "Amboanjobe quartier résidentiel, 1000 m²/ 110 000 Ar/m² titré borner"
+  },
+  {
+    "id": "terrain_15",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "10 ha by pass 200 000 Ar/m² titré borner"
+    ],
+    "description": "10 ha by pass 200 000 Ar/m² titré borner"
+  },
+  {
+    "id": "terrain_16",
+    "title": "Terrain Imerikasinina",
+    "type": "terrain",
+    "location": "Imerikasinina",
+    "price": 200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Imerikasinina 8 ha 200 000 Ar m² titré borner"
+    ],
+    "description": "Imerikasinina 8 ha 200 000 Ar m² titré borner"
+  },
+  {
+    "id": "terrain_17",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "67 ha en face de l'Akoor digue 2000 m² 200 000 Ar titré borner"
+    ],
+    "description": "67 ha en face de l'Akoor digue 2000 m² 200 000 Ar titré borner"
+  },
+  {
+    "id": "terrain_18",
+    "title": "Terrain Imeritsiatosika",
+    "type": "terrain",
+    "location": "Imeritsiatosika",
+    "price": 22000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Imeritsiatosika : 11ha prix : 22 000ar \\m2 titré borner"
+    ],
+    "description": "Imeritsiatosika : 11ha prix : 22 000ar \\m2 titré borner"
+  },
+  {
+    "id": "terrain_19",
+    "title": "Terrain Imeritsiatosika",
+    "type": "terrain",
+    "location": "Imeritsiatosika",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Imeritsiatosika 23ha morcelable prix : 20 000ar\\m2 titré borner"
+    ],
+    "description": "Imeritsiatosika 23ha morcelable prix : 20 000ar\\m2 titré borner"
+  },
+  {
+    "id": "terrain_20",
+    "title": "Terrain Imeritsiatosika",
+    "type": "terrain",
+    "location": "Imeritsiatosika",
+    "price": 10000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Imeritsiatosika 22ha prix :10 000ar/m2 morcelable ; titré borner"
+    ],
+    "description": "Imeritsiatosika 22ha prix :10 000ar/m2 morcelable ; titré borner"
+  },
+  {
+    "id": "terrain_21",
+    "title": "Terrain Ambatomiravavy",
+    "type": "terrain",
+    "location": "Ambatomiravavy",
+    "price": 12000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambatomiravavy : 20ha /12 000ar/m2 titré borner"
+    ],
+    "description": "Ambatomiravavy : 20ha /12 000ar/m2 titré borner"
+  },
+  {
+    "id": "terrain_22",
+    "title": "Terrain By-pass",
+    "type": "terrain",
+    "location": "By-pass",
+    "price": 180000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "By-pass 15 hectares (face Mada hôtel) 180 000 Ar/M²"
+    ],
+    "description": "By-pass 15 hectares (face Mada hôtel) 180 000 Ar/M²"
+  },
+  {
+    "id": "terrain_23",
+    "title": "Terrain Mantasoa",
+    "type": "terrain",
+    "location": "Mantasoa",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Mantasoa 1 h 7000 prix :20 000ar/m2"
+    ],
+    "description": "Mantasoa 1 h 7000 prix :20 000ar/m2"
+  },
+  {
+    "id": "terrain_24",
+    "title": "Terrain Ambohimangakely",
+    "type": "terrain",
+    "location": "Ambohimangakely",
+    "price": 120000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohimangakely sortant Ilafy 1 ha 120 000 Ar m² titré borner"
+    ],
+    "description": "Ambohimangakely sortant Ilafy 1 ha 120 000 Ar m² titré borner"
+  },
+  {
+    "id": "terrain_25",
+    "title": "Terrain by-pass",
+    "type": "terrain",
+    "location": "by-pass",
+    "price": 200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "by-pass 800 m² à 200 000 Ar/ m² titré borner"
+    ],
+    "description": "by-pass 800 m² à 200 000 Ar/ m² titré borner"
+  },
+  {
+    "id": "terrain_26",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 40000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "30 hectares bord de mer, Tapakala 12 km de Tamatave 40 000 Ar"
+    ],
+    "description": "30 hectares bord de mer, Tapakala 12 km de Tamatave 40 000 Ar"
+  },
+  {
+    "id": "terrain_27",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 40000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "6 hectares bord de mer, Vohitsohitra a 8 km Tamatave 40 000 Ar le m2"
+    ],
+    "description": "6 hectares bord de mer, Vohitsohitra a 8 km Tamatave 40 000 Ar le m2"
+  },
+  {
+    "id": "terrain_28",
+    "title": "Terrain Sainte",
+    "type": "terrain",
+    "location": "Sainte",
+    "price": 400000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Sainte marie, 1400 m²400 000 Ar le m²"
+    ],
+    "description": "Sainte marie, 1400 m²400 000 Ar le m²"
+  },
+  {
+    "id": "terrain_30",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 6000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "400 hectares 45 km de Majunga 6000 Ar le m2"
+    ],
+    "description": "400 hectares 45 km de Majunga 6000 Ar le m2"
+  },
+  {
+    "id": "terrain_31",
+    "title": "Terrain Alasora",
+    "type": "terrain",
+    "location": "Alasora",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alasora 6000/7000 m² près à bâtir Titré borner morcelable"
+    ],
+    "description": "Alasora 6000/7000 m² près à bâtir Titré borner morcelable"
+  },
+  {
+    "id": "terrain_32",
+    "title": "Terrain Alasora",
+    "type": "terrain",
+    "location": "Alasora",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alasora 4000 m² près à bâtir Titré borner morcelable"
+    ],
+    "description": "Alasora 4000 m² près à bâtir Titré borner morcelable"
+  },
+  {
+    "id": "terrain_33",
+    "title": "Terrain Ambohimangakely",
+    "type": "terrain",
+    "location": "Ambohimangakely",
+    "price": 160000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohimangakely Belites, 25000 M² derrière Mikiry pneu,160 000 Ar Cadastrer"
+    ],
+    "description": "Ambohimangakely Belites, 25000 M² derrière Mikiry pneu,160 000 Ar Cadastrer"
+  },
+  {
+    "id": "terrain_34",
+    "title": "Terrain Alasora",
+    "type": "terrain",
+    "location": "Alasora",
+    "price": 150000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alasora 10 Hectares, morcelable,150 000 Ar/M² cadastrer, a côté gare routière"
+    ],
+    "description": "Alasora 10 Hectares, morcelable,150 000 Ar/M² cadastrer, a côté gare routière"
+  },
+  {
+    "id": "terrain_35",
+    "title": "Terrain Morondava",
+    "type": "terrain",
+    "location": "Morondava",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Morondava, 13 Hectares, 20 000 Ar/M², bord de route, 2 minutes ville"
+    ],
+    "description": "Morondava, 13 Hectares, 20 000 Ar/M², bord de route, 2 minutes ville"
+  },
+  {
+    "id": "terrain_36",
+    "title": "Terrain Alarbia",
+    "type": "terrain",
+    "location": "Alarbia",
+    "price": 1400000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alarbia 2000m2, accès, à 150 m de la rue principal, château d’eau, prix 1 400 000 Ar/m2"
+    ],
+    "description": "Alarbia 2000m2, accès, à 150 m de la rue principal, château d’eau, prix 1 400 000 Ar/m2"
+  },
+  {
+    "id": "terrain_37",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 30000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "35 hectares, a Ikianja avaratra, titré borner 30 000 Ar/M²"
+    ],
+    "description": "35 hectares, a Ikianja avaratra, titré borner 30 000 Ar/M²"
+  },
+  {
+    "id": "terrain_38",
+    "title": "Terrain Ambohijanaka",
+    "type": "terrain",
+    "location": "Ambohijanaka",
+    "price": 80000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohijanaka, 3 Hectares, 80 000 Ar/M²"
+    ],
+    "description": "Ambohijanaka, 3 Hectares, 80 000 Ar/M²"
+  },
+  {
+    "id": "terrain_39",
+    "title": "Terrain Alasora",
+    "type": "terrain",
+    "location": "Alasora",
+    "price": 200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alasora 7 hectares (prêt abattoir) 200 000 Ar / M²(p-b-c) bord de route"
+    ],
+    "description": "Alasora 7 hectares (prêt abattoir) 200 000 Ar / M²(p-b-c) bord de route"
+  },
+  {
+    "id": "terrain_40",
+    "title": "Terrain Ivandry",
+    "type": "terrain",
+    "location": "Ivandry",
+    "price": 900000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ivandry 1770 m2 premier plan prix : 900 000 Ar/m²"
+    ],
+    "description": "Ivandry 1770 m2 premier plan prix : 900 000 Ar/m²"
+  },
+  {
+    "id": "terrain_41",
+    "title": "Terrain Ivandry",
+    "type": "terrain",
+    "location": "Ivandry",
+    "price": 900000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ivandry 2300m2 deuxième plan prix : 900 000 Ar/ m2, prêt à bâtir (côté n°40)"
+    ],
+    "description": "Ivandry 2300m2 deuxième plan prix : 900 000 Ar/ m2, prêt à bâtir (côté n°40)"
+  },
+  {
+    "id": "terrain_42",
+    "title": "Terrain Alasora",
+    "type": "terrain",
+    "location": "Alasora",
+    "price": 150000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alasora 7 Hectares, morcelable,150 000 Ar/M² cadastrer, à côté gare (restaurant"
+    ],
+    "description": "Alasora 7 Hectares, morcelable,150 000 Ar/M² cadastrer, à côté gare (restaurant"
+  },
+  {
+    "id": "terrain_43",
+    "title": "Terrain Talata",
+    "type": "terrain",
+    "location": "Talata",
+    "price": 10000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Talata Ny Volon'ondry ,28 Hectares après Sabotsy Namehana.10 000 Ar/M²"
+    ],
+    "description": "Talata Ny Volon'ondry ,28 Hectares après Sabotsy Namehana.10 000 Ar/M²"
+  },
+  {
+    "id": "terrain_44",
+    "title": "Terrain Ambohidratrimo",
+    "type": "terrain",
+    "location": "Ambohidratrimo",
+    "price": 100000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohidratrimo 16 Hectares 100 000 Ar/M²"
+    ],
+    "description": "Ambohidratrimo 16 Hectares 100 000 Ar/M²"
+  },
+  {
+    "id": "terrain_46",
+    "title": "Terrain Ambohijanaka",
+    "type": "terrain",
+    "location": "Ambohijanaka",
+    "price": 190000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohijanaka By pass prés THB, 5 hectares / 5 hectares / 3 hectares 190 000 Ar (P-B)"
+    ],
+    "description": "Ambohijanaka By pass prés THB, 5 hectares / 5 hectares / 3 hectares 190 000 Ar (P-B)"
+  },
+  {
+    "id": "terrain_47",
+    "title": "Terrain Ambohimangakely",
+    "type": "terrain",
+    "location": "Ambohimangakely",
+    "price": 140000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohimangakely : 6 ha, titré borné, accès 140 000 Ar /M²"
+    ],
+    "description": "Ambohimangakely : 6 ha, titré borné, accès 140 000 Ar /M²"
+  },
+  {
+    "id": "terrain_48",
+    "title": "Terrain Ankadikely",
+    "type": "terrain",
+    "location": "Ankadikely",
+    "price": 100000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ankadikely Ilafy 2700 M², cadastré, accès, 100 000 Ar /M²"
+    ],
+    "description": "Ankadikely Ilafy 2700 M², cadastré, accès, 100 000 Ar /M²"
+  },
+  {
+    "id": "terrain_49",
+    "title": "Terrain By",
+    "type": "terrain",
+    "location": "By",
+    "price": 200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "By ¨Pass : 1 Ha, Titré borné 200 000 Ar/ M²"
+    ],
+    "description": "By ¨Pass : 1 Ha, Titré borné 200 000 Ar/ M²"
+  },
+  {
+    "id": "terrain_50",
+    "title": "Terrain Ivandry",
+    "type": "terrain",
+    "location": "Ivandry",
+    "price": 1200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ivandry à côté Filatex 1875 m² 1 200 000 Ar /m²"
+    ],
+    "description": "Ivandry à côté Filatex 1875 m² 1 200 000 Ar /m²"
+  },
+  {
+    "id": "terrain_51",
+    "title": "Terrain Mangoro",
+    "type": "terrain",
+    "location": "Mangoro",
+    "price": 216000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Mangoro Moramanga 10 Ha 17 Km de Moramanga RN2 16 000 Ar/m²(T-B)"
+    ],
+    "description": "Mangoro Moramanga 10 Ha 17 Km de Moramanga RN2 16 000 Ar/m²(T-B)"
+  },
+  {
+    "id": "terrain_52",
+    "title": "Terrain AMBOHIMALAZA",
+    "type": "terrain",
+    "location": "AMBOHIMALAZA",
+    "price": 57,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "AMBOHIMALAZA : 31 Ha 57 ares : accès, titré, borné 10 000 Ar/m²"
+    ],
+    "description": "AMBOHIMALAZA : 31 Ha 57 ares : accès, titré, borné 10 000 Ar/m²"
+  },
+  {
+    "id": "terrain_53",
+    "title": "Terrain Tsarahonenana",
+    "type": "terrain",
+    "location": "Tsarahonenana",
+    "price": 100000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Tsarahonenana, 06 ha 56 a 49 ca 100 000 Ar/M²"
+    ],
+    "description": "Tsarahonenana, 06 ha 56 a 49 ca 100 000 Ar/M²"
+  },
+  {
+    "id": "terrain_54",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 10000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy Be 88 Hectares titre borné d Vue sur mer avec plantation d ylang ylang deux petit cascade privée 10 000 Ar/ m², à 10 min ville"
+    ],
+    "description": "Nosy Be 88 Hectares titre borné d Vue sur mer avec plantation d ylang ylang deux petit cascade privée 10 000 Ar/ m², à 10 min ville"
+  },
+  {
+    "id": "terrain_55",
+    "title": "Terrain Ambatobe",
+    "type": "terrain",
+    "location": "Ambatobe",
+    "price": 150000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambatobe Atanety Be, 5000 M², 150 000 Ar/M² (T-B)"
+    ],
+    "description": "Ambatobe Atanety Be, 5000 M², 150 000 Ar/M² (T-B)"
+  },
+  {
+    "id": "terrain_56",
+    "title": "Terrain Anjomakely",
+    "type": "terrain",
+    "location": "Anjomakely",
+    "price": 75000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Anjomakely 7 km de l’aéroport.1 hectare 2 -ème plan. (T-b) 75 000ar/m2"
+    ],
+    "description": "Anjomakely 7 km de l’aéroport.1 hectare 2 -ème plan. (T-b) 75 000ar/m2"
+  },
+  {
+    "id": "terrain_57",
+    "title": "Terrain Masindray",
+    "type": "terrain",
+    "location": "Masindray",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Masindray proche bypass 5ha (P-B/T-B) bord de route 180.000 Ar/m²"
+    ],
+    "description": "Masindray proche bypass 5ha (P-B/T-B) bord de route 180.000 Ar/m²"
+  },
+  {
+    "id": "terrain_58",
+    "title": "Terrain Andranoambo",
+    "type": "terrain",
+    "location": "Andranoambo",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Andranoambo Akoor digue 1040 m², bdr rocade (T-B) 200.000 Ar/m²"
+    ],
+    "description": "Andranoambo Akoor digue 1040 m², bdr rocade (T-B) 200.000 Ar/m²"
+  },
+  {
+    "id": "terrain_59",
+    "title": "Terrain Tamatave",
+    "type": "terrain",
+    "location": "Tamatave",
+    "price": 25000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Tamatave 400 Hectares (T-B) 25 000 Ar/ m² Ar"
+    ],
+    "description": "Tamatave 400 Hectares (T-B) 25 000 Ar/ m² Ar"
+  },
+  {
+    "id": "terrain_60",
+    "title": "Terrain Ambohimangakely",
+    "type": "terrain",
+    "location": "Ambohimangakely",
+    "price": 300000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohimangakely Belites,3000 m² (B-R RN2) remblayer 300 000 Ar le M²"
+    ],
+    "description": "Ambohimangakely Belites,3000 m² (B-R RN2) remblayer 300 000 Ar le M²"
+  },
+  {
+    "id": "terrain_61",
+    "title": "Terrain ivato",
+    "type": "terrain",
+    "location": "ivato",
+    "price": 120000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "ivato 1km de l’aéroport 5ha non morcelable (T-B) 120 000 Ar/m2"
+    ],
+    "description": "ivato 1km de l’aéroport 5ha non morcelable (T-B) 120 000 Ar/m2"
+  },
+  {
+    "id": "terrain_62",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 25000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "70 hectares, titré borner 25 000 Ar Andakana 5 km après Alakamisy bord de route"
+    ],
+    "description": "70 hectares, titré borner 25 000 Ar Andakana 5 km après Alakamisy bord de route"
+  },
+  {
+    "id": "terrain_63",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 50000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "2 hectares, titré borner 50 000 Ar Andakana 4 km après Alakamisy bord de route"
+    ],
+    "description": "2 hectares, titré borner 50 000 Ar Andakana 4 km après Alakamisy bord de route"
+  },
+  {
+    "id": "terrain_64",
+    "title": "Terrain Alakamisy",
+    "type": "terrain",
+    "location": "Alakamisy",
+    "price": 120000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alakamisy Ambohidratrimo, 1 hectares 120 000 Ar accès voiture"
+    ],
+    "description": "Alakamisy Ambohidratrimo, 1 hectares 120 000 Ar accès voiture"
+  },
+  {
+    "id": "terrain_65",
+    "title": "Terrain Arivonimamo",
+    "type": "terrain",
+    "location": "Arivonimamo",
+    "price": 10000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Arivonimamo 86 Hectares titré borner, 10 000 Ar le M²"
+    ],
+    "description": "Arivonimamo 86 Hectares titré borner, 10 000 Ar le M²"
+  },
+  {
+    "id": "terrain_66",
+    "title": "Terrain Ambohidratrimo",
+    "type": "terrain",
+    "location": "Ambohidratrimo",
+    "price": 60000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohidratrimo, 5 hectares 60 000 Ar accès camion 2.7 km RN4"
+    ],
+    "description": "Ambohidratrimo, 5 hectares 60 000 Ar accès camion 2.7 km RN4"
+  },
+  {
+    "id": "terrain_67",
+    "title": "Terrain Moramanga",
+    "type": "terrain",
+    "location": "Moramanga",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Moramanga 20 ha T-B 60m RN 2 B-R 12 Km Moramanga vers Tananarive 20 000 Ar/m²"
+    ],
+    "description": "Moramanga 20 ha T-B 60m RN 2 B-R 12 Km Moramanga vers Tananarive 20 000 Ar/m²"
+  },
+  {
+    "id": "terrain_68",
+    "title": "Terrain Moramanga",
+    "type": "terrain",
+    "location": "Moramanga",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Moramanga 5 ha T-B / B-R 12 Km Moramanga vers Tananarive 20 000 Ar/M²"
+    ],
+    "description": "Moramanga 5 ha T-B / B-R 12 Km Moramanga vers Tananarive 20 000 Ar/M²"
+  },
+  {
+    "id": "terrain_69",
+    "title": "Terrain Moramanga",
+    "type": "terrain",
+    "location": "Moramanga",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Moramanga 4 ha T-B / B-R 12 Km Moramanga vers Tananarive 20 000 Ar/m²"
+    ],
+    "description": "Moramanga 4 ha T-B / B-R 12 Km Moramanga vers Tananarive 20 000 Ar/m²"
+  },
+  {
+    "id": "terrain_70",
+    "title": "Terrain Alakamisy",
+    "type": "terrain",
+    "location": "Alakamisy",
+    "price": 150000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alakamisy Ambohidratrimo, 5000 M² 150 000 Ar/M² T-B/ B-R"
+    ],
+    "description": "Alakamisy Ambohidratrimo, 5000 M² 150 000 Ar/M² T-B/ B-R"
+  },
+  {
+    "id": "terrain_71",
+    "title": "Terrain Ambohidratrimo",
+    "type": "terrain",
+    "location": "Ambohidratrimo",
+    "price": 100000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohidratrimo 3 hectares 100 000 Ar, 50 mètres RN, bord de route goudronner"
+    ],
+    "description": "Ambohidratrimo 3 hectares 100 000 Ar, 50 mètres RN, bord de route goudronner"
+  },
+  {
+    "id": "terrain_72",
+    "title": "Terrain By",
+    "type": "terrain",
+    "location": "By",
+    "price": 200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "By ¨Pass : 900 m², Titré borné 200 000 Ar/ M² à côté du 49) By ¨Pass : 1 Ha, Titré borné 200 000 Ar/ M² c'est proche du pont rouge sur la route qui va de bypass a Filatex"
+    ],
+    "description": "By ¨Pass : 900 m², Titré borné 200 000 Ar/ M² à côté du 49) By ¨Pass : 1 Ha, Titré borné 200 000 Ar/ M² c'est proche du pont rouge sur la route qui va de bypass a Filatex"
+  },
+  {
+    "id": "terrain_73",
+    "title": "Terrain Anosizato",
+    "type": "terrain",
+    "location": "Anosizato",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Anosizato 06ha.80a.67ca juste derrière la station jovenna l'accès mais c’est des routes pavées mais pas route principale"
+    ],
+    "description": "Anosizato 06ha.80a.67ca juste derrière la station jovenna l'accès mais c’est des routes pavées mais pas route principale"
+  },
+  {
+    "id": "terrain_74",
+    "title": "Terrain Ambohidratrimo",
+    "type": "terrain",
+    "location": "Ambohidratrimo",
+    "price": 300000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohidratrimo 3400 m² bord du lac morcelable en deux 300 000 Ar titré borner"
+    ],
+    "description": "Ambohidratrimo 3400 m² bord du lac morcelable en deux 300 000 Ar titré borner"
+  },
+  {
+    "id": "terrain_75",
+    "title": "Terrain Ambohidratrimo",
+    "type": "terrain",
+    "location": "Ambohidratrimo",
+    "price": 200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohidratrimo 1000 m² 200 000 Ar/m² titré borner"
+    ],
+    "description": "Ambohidratrimo 1000 m² 200 000 Ar/m² titré borner"
+  },
+  {
+    "id": "terrain_76",
+    "title": "Terrain Analavory",
+    "type": "terrain",
+    "location": "Analavory",
+    "price": 2000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Analavory, 1340 hectares, titre borner 2000 Ar/m², bord de route RN1, terrain plat et Volcanique"
+    ],
+    "description": "Analavory, 1340 hectares, titre borner 2000 Ar/m², bord de route RN1, terrain plat et Volcanique"
+  },
+  {
+    "id": "terrain_77",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 100000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy Be Andiliana 1 Hectares 9127 m2 Bord de mer 100 000 Ar"
+    ],
+    "description": "Nosy Be Andiliana 1 Hectares 9127 m2 Bord de mer 100 000 Ar"
+  },
+  {
+    "id": "terrain_78",
+    "title": "Terrain Ambohimangakely",
+    "type": "terrain",
+    "location": "Ambohimangakely",
+    "price": 250000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohimangakely,16 hectares RN2, 50 mètres âpres jovenna double 250 000 Ar"
+    ],
+    "description": "Ambohimangakely,16 hectares RN2, 50 mètres âpres jovenna double 250 000 Ar"
+  },
+  {
+    "id": "terrain_79",
+    "title": "Terrain Ivandry",
+    "type": "terrain",
+    "location": "Ivandry",
+    "price": 650000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ivandry à côté de Filatex : 950m² 650 000 Ar le m² champs d'Ignames (saonjo)"
+    ],
+    "description": "Ivandry à côté de Filatex : 950m² 650 000 Ar le m² champs d'Ignames (saonjo)"
+  },
+  {
+    "id": "terrain_80",
+    "title": "Terrain Masindray",
+    "type": "terrain",
+    "location": "Masindray",
+    "price": 14000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Masindray prêt by-pass, 50 hectares 14 000 Ar/m²"
+    ],
+    "description": "Masindray prêt by-pass, 50 hectares 14 000 Ar/m²"
+  },
+  {
+    "id": "terrain_81",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 40000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy Be 70 h bord de mer 70 hectares de l'aéroport 40 000 Ar"
+    ],
+    "description": "Nosy Be 70 h bord de mer 70 hectares de l'aéroport 40 000 Ar"
+  },
+  {
+    "id": "terrain_82",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 270000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy Be terrain entre 2000 et 5000 m2 70 000 Ar le m²"
+    ],
+    "description": "Nosy Be terrain entre 2000 et 5000 m2 70 000 Ar le m²"
+  },
+  {
+    "id": "terrain_83",
+    "title": "Terrain ILAFY",
+    "type": "terrain",
+    "location": "ILAFY",
+    "price": 50000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "ILAFY AMBOHIBE, Terrain 5900m2, , 50 000 Ar le m²"
+    ],
+    "description": "ILAFY AMBOHIBE, Terrain 5900m2, , 50 000 Ar le m²"
+  },
+  {
+    "id": "terrain_84",
+    "title": "Terrain Ambohimangakely",
+    "type": "terrain",
+    "location": "Ambohimangakely",
+    "price": 150000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohimangakely, PK 14 RN2 / 5 hectares morcelable 2 hectares min 150 000 Ar le m²"
+    ],
+    "description": "Ambohimangakely, PK 14 RN2 / 5 hectares morcelable 2 hectares min 150 000 Ar le m²"
+  },
+  {
+    "id": "terrain_85",
+    "title": "Terrain Antanamena",
+    "type": "terrain",
+    "location": "Antanamena",
+    "price": 2500000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Antanamena 200 m² titré borner 2 500 000 Ar le m² près écoles"
+    ],
+    "description": "Antanamena 200 m² titré borner 2 500 000 Ar le m² près écoles"
+  },
+  {
+    "id": "terrain_86",
+    "title": "Terrain Ambohimangakely",
+    "type": "terrain",
+    "location": "Ambohimangakely",
+    "price": 250000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohimangakely 4000 m² à côté rond-point by pass, cadastrer 250 000 Ar m²"
+    ],
+    "description": "Ambohimangakely 4000 m² à côté rond-point by pass, cadastrer 250 000 Ar m²"
+  },
+  {
+    "id": "terrain_87",
+    "title": "Terrain Ambanintsena",
+    "type": "terrain",
+    "location": "Ambanintsena",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambanintsena 404 hectares morcelable 20 000 Ar le m² (B-R) RN2  (T-B)"
+    ],
+    "description": "Ambanintsena 404 hectares morcelable 20 000 Ar le m² (B-R) RN2  (T-B)"
+  },
+  {
+    "id": "terrain_88",
+    "title": "Terrain Alarbia",
+    "type": "terrain",
+    "location": "Alarbia",
+    "price": 1500000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alarbia 2000 m2 deuxième plan château d’eau 1 500 000 Ar"
+    ],
+    "description": "Alarbia 2000 m2 deuxième plan château d’eau 1 500 000 Ar"
+  },
+  {
+    "id": "terrain_89",
+    "title": "Terrain r",
+    "type": "terrain",
+    "location": "r",
+    "price": 160000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "réserve d'eau ivato 5000 m2 a 160 000 Ar le m²10 min alarbia et 5 min aéroport (P-B)"
+    ],
+    "description": "réserve d'eau ivato 5000 m2 a 160 000 Ar le m²10 min alarbia et 5 min aéroport (P-B)"
+  },
+  {
+    "id": "terrain_90",
+    "title": "Terrain Foulpoint",
+    "type": "terrain",
+    "location": "Foulpoint",
+    "price": 15000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Foulpoint (proche) 1940 m² proche mer accès, titré borner, 15 000 Ar le m²"
+    ],
+    "description": "Foulpoint (proche) 1940 m² proche mer accès, titré borner, 15 000 Ar le m²"
+  },
+  {
+    "id": "terrain_91",
+    "title": "Terrain Masindray",
+    "type": "terrain",
+    "location": "Masindray",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Masindray bypass 1 ha 6300 (P-B/T-B) (B-R)100.000 Ar/m²"
+    ],
+    "description": "Masindray bypass 1 ha 6300 (P-B/T-B) (B-R)100.000 Ar/m²"
+  },
+  {
+    "id": "terrain_92",
+    "title": "Terrain Ambohimalaza",
+    "type": "terrain",
+    "location": "Ambohimalaza",
+    "price": 14000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohimalaza 163 hectare, B-R, T-B, morcelable ;14 000 Ar le m²"
+    ],
+    "description": "Ambohimalaza 163 hectare, B-R, T-B, morcelable ;14 000 Ar le m²"
+  },
+  {
+    "id": "terrain_93",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 250000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy Be Andiliana 4 hectares 300m2 50 000 Ar le M²"
+    ],
+    "description": "Nosy Be Andiliana 4 hectares 300m2 50 000 Ar le M²"
+  },
+  {
+    "id": "terrain_94",
+    "title": "Terrain Nosy-Faly",
+    "type": "terrain",
+    "location": "Nosy-Faly",
+    "price": 30000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy-Faly 63 hectares 54 A 49 Ca, 30 000 Ar le m² titre-borne,"
+    ],
+    "description": "Nosy-Faly 63 hectares 54 A 49 Ca, 30 000 Ar le m² titre-borne,"
+  },
+  {
+    "id": "terrain_95",
+    "title": "Terrain Ile",
+    "type": "terrain",
+    "location": "Ile",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ile de Bain de Russe 39 hectares"
+    ],
+    "description": "Ile de Bain de Russe 39 hectares"
+  },
+  {
+    "id": "terrain_96",
+    "title": "Terrain Nosy-Be",
+    "type": "terrain",
+    "location": "Nosy-Be",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy-Be Ambalahonko 14 Hectares"
+    ],
+    "description": "Nosy-Be Ambalahonko 14 Hectares"
+  },
+  {
+    "id": "terrain_97",
+    "title": "Terrain NOSY",
+    "type": "terrain",
+    "location": "NOSY",
+    "price": 60000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "NOSY BE AMPASIPOHY 4357 M² 60 000 Ar"
+    ],
+    "description": "NOSY BE AMPASIPOHY 4357 M² 60 000 Ar"
+  },
+  {
+    "id": "terrain_98",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "île de Sakatia, 3 hectares, 20 000 Ar le M²,"
+    ],
+    "description": "île de Sakatia, 3 hectares, 20 000 Ar le M²,"
+  },
+  {
+    "id": "terrain_99",
+    "title": "Terrain Nosy-Be",
+    "type": "terrain",
+    "location": "Nosy-Be",
+    "price": 18000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy-Be Tsagnolagna 19 Hectares, titré borner 18 000 Ar le M²"
+    ],
+    "description": "Nosy-Be Tsagnolagna 19 Hectares, titré borner 18 000 Ar le M²"
+  },
+  {
+    "id": "terrain_100",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 50000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy Be Navetsy, 8 hectares, 50 000 Ar le M²"
+    ],
+    "description": "Nosy Be Navetsy, 8 hectares, 50 000 Ar le M²"
+  },
+  {
+    "id": "terrain_101",
+    "title": "Terrain Nosy-Faly",
+    "type": "terrain",
+    "location": "Nosy-Faly",
+    "price": 40000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy-Faly, 1 Hectares 6000 M2 à 40 000 Ar/M2"
+    ],
+    "description": "Nosy-Faly, 1 Hectares 6000 M2 à 40 000 Ar/M2"
+  },
+  {
+    "id": "terrain_102",
+    "title": "Terrain Nosy-Be",
+    "type": "terrain",
+    "location": "Nosy-Be",
+    "price": 30000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy-Be ANTAFIANAMBITRY ,6 hectares, 30 000 Ar le M²"
+    ],
+    "description": "Nosy-Be ANTAFIANAMBITRY ,6 hectares, 30 000 Ar le M²"
+  },
+  {
+    "id": "terrain_103",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 40000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy Kisimany 7 ha sur, 40 000 Ar le M²"
+    ],
+    "description": "Nosy Kisimany 7 ha sur, 40 000 Ar le M²"
+  },
+  {
+    "id": "terrain_104",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy Be ANDILANA TANAMITARANA, 5 hectares"
+    ],
+    "description": "Nosy Be ANDILANA TANAMITARANA, 5 hectares"
+  },
+  {
+    "id": "terrain_105",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 80000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy faly sise Andrahibo 5 hectares 0502- 80 000 ar le m²,"
+    ],
+    "description": "Nosy faly sise Andrahibo 5 hectares 0502- 80 000 ar le m²,"
+  },
+  {
+    "id": "terrain_106",
+    "title": "Terrain Diego",
+    "type": "terrain",
+    "location": "Diego",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Diego ramene 1 hectare 74 CA bord de mer, 20 000 Ar le M²"
+    ],
+    "description": "Diego ramene 1 hectare 74 CA bord de mer, 20 000 Ar le M²"
+  },
+  {
+    "id": "terrain_107",
+    "title": "Terrain Nosy",
+    "type": "terrain",
+    "location": "Nosy",
+    "price": 60000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Nosy Be Amporaha  7ha (Nord)60 000 Ar le M²,.borné Accessible par 4x4 ou par mer à 1h d'Andilana."
+    ],
+    "description": "Nosy Be Amporaha  7ha (Nord)60 000 Ar le M²,.borné Accessible par 4x4 ou par mer à 1h d'Andilana."
+  },
+  {
+    "id": "terrain_109",
+    "title": "Terrain NOSY-KOMBA",
+    "type": "terrain",
+    "location": "NOSY-KOMBA",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "NOSY-KOMBA, 1326 m2 ( 647m2 et 679m2, titré-borne,bord de mer."
+    ],
+    "description": "NOSY-KOMBA, 1326 m2 ( 647m2 et 679m2, titré-borne,bord de mer."
+  },
+  {
+    "id": "terrain_110",
+    "title": "Terrain Andranomanelatra",
+    "type": "terrain",
+    "location": "Andranomanelatra",
+    "price": 2000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Andranomanelatra Antsirabe, 390 hectares, 2 000 Ar le m², source d'eau ranovisy"
+    ],
+    "description": "Andranomanelatra Antsirabe, 390 hectares, 2 000 Ar le m², source d'eau ranovisy"
+  },
+  {
+    "id": "terrain_111",
+    "title": "Terrain entre",
+    "type": "terrain",
+    "location": "entre",
+    "price": 2000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "entre Moramanga et Ambatondrazaka, 800 Hectares, 2000 Ar le m², T-B ,route en cours goudronnage par rajoelina"
+    ],
+    "description": "entre Moramanga et Ambatondrazaka, 800 Hectares, 2000 Ar le m², T-B ,route en cours goudronnage par rajoelina"
+  },
+  {
+    "id": "terrain_112",
+    "title": "Terrain Andranovelona",
+    "type": "terrain",
+    "location": "Andranovelona",
+    "price": 4000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Andranovelona 50 hectares boisé; 4000 Ar le m² avec accès"
+    ],
+    "description": "Andranovelona 50 hectares boisé; 4000 Ar le m² avec accès"
+  },
+  {
+    "id": "terrain_113",
+    "title": "Terrain Ankazobe",
+    "type": "terrain",
+    "location": "Ankazobe",
+    "price": 3000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ankazobe;300 ha à bord de route RN4 ; 3000 Ar le M²"
+    ],
+    "description": "Ankazobe;300 ha à bord de route RN4 ; 3000 Ar le M²"
+  },
+  {
+    "id": "terrain_114",
+    "title": "Terrain Mahombo",
+    "type": "terrain",
+    "location": "Mahombo",
+    "price": 60000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Mahombo, 30 Hectares titré borner bord de mer 60 000 Ar le M²"
+    ],
+    "description": "Mahombo, 30 Hectares titré borner bord de mer 60 000 Ar le M²"
+  },
+  {
+    "id": "terrain_117",
+    "title": "Terrain By",
+    "type": "terrain",
+    "location": "By",
+    "price": 250000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "By pass Belites 2 hectares premier plan bord de route, 250 000 Ar le m²"
+    ],
+    "description": "By pass Belites 2 hectares premier plan bord de route, 250 000 Ar le m²"
+  },
+  {
+    "id": "terrain_118",
+    "title": "Terrain Imerikasinina",
+    "type": "terrain",
+    "location": "Imerikasinina",
+    "price": 60000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Imerikasinina 20 ha 60 000 Ar m² titré borner"
+    ],
+    "description": "Imerikasinina 20 ha 60 000 Ar m² titré borner"
+  },
+  {
+    "id": "terrain_120",
+    "title": "Terrain Tul",
+    "type": "terrain",
+    "location": "Tul",
+    "price": 16000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Tuléar 9 hectares bord de mer 16 000 Ar le m²"
+    ],
+    "description": "Tuléar 9 hectares bord de mer 16 000 Ar le m²"
+  },
+  {
+    "id": "terrain_121",
+    "title": "Terrain Foulpoint",
+    "type": "terrain",
+    "location": "Foulpoint",
+    "price": 60000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Foulpoint, 20 hectares 60 000 Ar le m² titré et borné, Bord de mer & bord de la RN5"
+    ],
+    "description": "Foulpoint, 20 hectares 60 000 Ar le m² titré et borné, Bord de mer & bord de la RN5"
+  },
+  {
+    "id": "terrain_122",
+    "title": "Terrain Antsirabe",
+    "type": "terrain",
+    "location": "Antsirabe",
+    "price": 12000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Antsirabe ville Andranonahoatra 8 ha, 12 000 Ar le m²"
+    ],
+    "description": "Antsirabe ville Andranonahoatra 8 ha, 12 000 Ar le m²"
+  },
+  {
+    "id": "terrain_123",
+    "title": "Terrain Antsirabe",
+    "type": "terrain",
+    "location": "Antsirabe",
+    "price": 16000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Antsirabe banlieu Andranomanelatra 10 ha, 16 000 Ar"
+    ],
+    "description": "Antsirabe banlieu Andranomanelatra 10 ha, 16 000 Ar"
+  },
+  {
+    "id": "terrain_126",
+    "title": "Terrain Ambanintsena",
+    "type": "terrain",
+    "location": "Ambanintsena",
+    "price": 230000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambanintsena 16 hectares (5+11) bord de route RN2 30 000 Ar le m²"
+    ],
+    "description": "Ambanintsena 16 hectares (5+11) bord de route RN2 30 000 Ar le m²"
+  },
+  {
+    "id": "terrain_127",
+    "title": "Terrain Ambanintsena",
+    "type": "terrain",
+    "location": "Ambanintsena",
+    "price": 16000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambanintsena (avant carion) 8 ha titré borner 16 000 Ar"
+    ],
+    "description": "Ambanintsena (avant carion) 8 ha titré borner 16 000 Ar"
+  },
+  {
+    "id": "terrain_128",
+    "title": "Terrain Ambomalaza",
+    "type": "terrain",
+    "location": "Ambomalaza",
+    "price": 40000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambomalaza 4 hectares bord de route rn2, cadastrer, 40 000 Ar le m²"
+    ],
+    "description": "Ambomalaza 4 hectares bord de route rn2, cadastrer, 40 000 Ar le m²"
+  },
+  {
+    "id": "terrain_129",
+    "title": "Terrain Ambomalaza",
+    "type": "terrain",
+    "location": "Ambomalaza",
+    "price": 60000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambomalaza 2 hectares rn2, T-B, 60 000 Ar/m² (côtè ilot parc)"
+    ],
+    "description": "Ambomalaza 2 hectares rn2, T-B, 60 000 Ar/m² (côtè ilot parc)"
+  },
+  {
+    "id": "terrain_130",
+    "title": "Terrain Ambomalaza",
+    "type": "terrain",
+    "location": "Ambomalaza",
+    "price": 40000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambomalaza 25 hectares prêt rn2, cadastrer , 40 000 Ar/m²"
+    ],
+    "description": "Ambomalaza 25 hectares prêt rn2, cadastrer , 40 000 Ar/m²"
+  },
+  {
+    "id": "terrain_131",
+    "title": "Terrain Madagascar",
+    "type": "terrain",
+    "location": "Madagascar",
+    "price": 30000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "30 hectares titré bornée ambatomirahavy 30 000 Ar le m² deuxième plan 250 mètre route principale accès prêt a batir"
+    ],
+    "description": "30 hectares titré bornée ambatomirahavy 30 000 Ar le m² deuxième plan 250 mètre route principale accès prêt a batir"
+  },
+  {
+    "id": "terrain_132",
+    "title": "Terrain Finaratsoa",
+    "type": "terrain",
+    "location": "Finaratsoa",
+    "price": 2400,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Finaratsoa Entre andranovorivato et talatanapano,  10 hectares , 2400  Ar/m²"
+    ],
+    "description": "Finaratsoa Entre andranovorivato et talatanapano,  10 hectares , 2400  Ar/m²"
+  },
+  {
+    "id": "terrain_133",
+    "title": "Terrain Finaratsoa",
+    "type": "terrain",
+    "location": "Finaratsoa",
+    "price": 2000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Finaratsoa Andranovorivato,  4 hectares , 2000  Ar/m²"
+    ],
+    "description": "Finaratsoa Andranovorivato,  4 hectares , 2000  Ar/m²"
+  },
+  {
+    "id": "terrain_134",
+    "title": "Terrain Ambaniala",
+    "type": "terrain",
+    "location": "Ambaniala",
+    "price": 5,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambaniala Itaosy terrain de 500 m² (5 are) , avec 2 villas, 520 000 000 Ar , titré et borné , papier complet."
+    ],
+    "description": "Ambaniala Itaosy terrain de 500 m² (5 are) , avec 2 villas, 520 000 000 Ar , titré et borné , papier complet."
+  },
+  {
+    "id": "terrain_135",
+    "title": "Terrain Antananarivo",
+    "type": "terrain",
+    "location": "Antananarivo",
+    "price": 600000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Antananarivo 67 ha ,900 m² centre ville, titré borner 600 000 Ar le m²"
+    ],
+    "description": "Antananarivo 67 ha ,900 m² centre ville, titré borner 600 000 Ar le m²"
+  },
+  {
+    "id": "terrain_136",
+    "title": "Terrain Mahombo",
+    "type": "terrain",
+    "location": "Mahombo",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Mahombo, 5000 M², 20 000 Ar le m² bord de mer, titré borner accès voiture, deuxième plan"
+    ],
+    "description": "Mahombo, 5000 M², 20 000 Ar le m² bord de mer, titré borner accès voiture, deuxième plan"
+  },
+  {
+    "id": "terrain_137",
+    "title": "Terrain Ankadimbahoaka",
+    "type": "terrain",
+    "location": "Ankadimbahoaka",
+    "price": 300000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ankadimbahoaka 6000 m² 2 eme plan, 500 metre depuis la route principale 300 000 Ar le m²"
+    ],
+    "description": "Ankadimbahoaka 6000 m² 2 eme plan, 500 metre depuis la route principale 300 000 Ar le m²"
+  },
+  {
+    "id": "terrain_138",
+    "title": "Terrain Ambohitromby",
+    "type": "terrain",
+    "location": "Ambohitromby",
+    "price": 80000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohitromby havana 1000 m² 80 000 Ar le M²"
+    ],
+    "description": "Ambohitromby havana 1000 m² 80 000 Ar le M²"
+  },
+  {
+    "id": "terrain_139",
+    "title": "Terrain By-pass",
+    "type": "terrain",
+    "location": "By-pass",
+    "price": 90000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "By-pass akadievo, 6000 m² / 90 000 Ar le m² bord route en face de station shell a remblayer"
+    ],
+    "description": "By-pass akadievo, 6000 m² / 90 000 Ar le m² bord route en face de station shell a remblayer"
+  },
+  {
+    "id": "terrain_140",
+    "title": "Terrain Andrianarivo",
+    "type": "terrain",
+    "location": "Andrianarivo",
+    "price": 240000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Andrianarivo ankaraobato 700 m² accès voiture 240 000 Ar le m²"
+    ],
+    "description": "Andrianarivo ankaraobato 700 m² accès voiture 240 000 Ar le m²"
+  },
+  {
+    "id": "terrain_141",
+    "title": "Terrain By",
+    "type": "terrain",
+    "location": "By",
+    "price": 160000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "By -pass prêt rocade SOGEA, 2 hectares à remblayer, 160 000 Ar le M² bord de route, titré borner"
+    ],
+    "description": "By -pass prêt rocade SOGEA, 2 hectares à remblayer, 160 000 Ar le M² bord de route, titré borner"
+  },
+  {
+    "id": "terrain_143",
+    "title": "Terrain Ambatobe",
+    "type": "terrain",
+    "location": "Ambatobe",
+    "price": 100000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambatobe Ilafy, 2 hectares titré borner, 100 000 Ar, route paves"
+    ],
+    "description": "Ambatobe Ilafy, 2 hectares titré borner, 100 000 Ar, route paves"
+  },
+  {
+    "id": "terrain_144",
+    "title": "Terrain Ivato",
+    "type": "terrain",
+    "location": "Ivato",
+    "price": 80000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ivato, route croc farm, 2 hectares, 80 000 Ar le M² , titré borner, accès"
+    ],
+    "description": "Ivato, route croc farm, 2 hectares, 80 000 Ar le M² , titré borner, accès"
+  },
+  {
+    "id": "terrain_145",
+    "title": "Terrain Ivato",
+    "type": "terrain",
+    "location": "Ivato",
+    "price": 80000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ivato don bosco, 4 hectares, 80 000 Ar le M², titré borner, accès"
+    ],
+    "description": "Ivato don bosco, 4 hectares, 80 000 Ar le M², titré borner, accès"
+  },
+  {
+    "id": "terrain_146",
+    "title": "Terrain Moramanga",
+    "type": "terrain",
+    "location": "Moramanga",
+    "price": 18000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Moramanga, 80 hectares bord de route principale, 18 000 Ar le M²"
+    ],
+    "description": "Moramanga, 80 hectares bord de route principale, 18 000 Ar le M²"
+  },
+  {
+    "id": "terrain_147",
+    "title": "Terrain Anosizato",
+    "type": "terrain",
+    "location": "Anosizato",
+    "price": 190000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Anosizato sicam,  1 hectares, bord de route, 190 000 Ar le M² à remblayer"
+    ],
+    "description": "Anosizato sicam,  1 hectares, bord de route, 190 000 Ar le M² à remblayer"
+  },
+  {
+    "id": "terrain_148",
+    "title": "Terrain Ampitatafika",
+    "type": "terrain",
+    "location": "Ampitatafika",
+    "price": 70000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ampitatafika , 2 hectares  70 000 Ar, titré borner"
+    ],
+    "description": "Ampitatafika , 2 hectares  70 000 Ar, titré borner"
+  },
+  {
+    "id": "terrain_149",
+    "title": "Terrain rocade",
+    "type": "terrain",
+    "location": "rocade",
+    "price": 340000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "rocade lalambaovao, 5000m2 pret a batir, 340 000 Ar le M²"
+    ],
+    "description": "rocade lalambaovao, 5000m2 pret a batir, 340 000 Ar le M²"
+  },
+  {
+    "id": "terrain_150",
+    "title": "Terrain Anjomakely",
+    "type": "terrain",
+    "location": "Anjomakely",
+    "price": 42500,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Anjomakely Ivato, 2 hectares, 42 500 Ar le M² , route pavé, 1 km RN,  avec parc et Villa"
+    ],
+    "description": "Anjomakely Ivato, 2 hectares, 42 500 Ar le M² , route pavé, 1 km RN,  avec parc et Villa"
+  },
+  {
+    "id": "terrain_151",
+    "title": "Terrain lafy",
+    "type": "terrain",
+    "location": "lafy",
+    "price": 100000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "lafy ambatobe, 4000 M²,  100 000 Ar le M², titré borner, Bord de route"
+    ],
+    "description": "lafy ambatobe, 4000 M²,  100 000 Ar le M², titré borner, Bord de route"
+  },
+  {
+    "id": "terrain_152",
+    "title": "Terrain Ambohitrinimanga",
+    "type": "terrain",
+    "location": "Ambohitrinimanga",
+    "price": 40000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohitrinimanga RN3 / 2 hectares titré borner 40 000 Ar le m²"
+    ],
+    "description": "Ambohitrinimanga RN3 / 2 hectares titré borner 40 000 Ar le m²"
+  },
+  {
+    "id": "terrain_154",
+    "title": "Terrain tanjombato",
+    "type": "terrain",
+    "location": "tanjombato",
+    "price": 160000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "tanjombato 1 hectares, titré borné, accès prix 160 000 Ar le m²"
+    ],
+    "description": "tanjombato 1 hectares, titré borné, accès prix 160 000 Ar le m²"
+  },
+  {
+    "id": "terrain_155",
+    "title": "Terrain rocade",
+    "type": "terrain",
+    "location": "rocade",
+    "price": 350000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "rocade lalambaovao, 850 m2, pret a batir, 350 000 Ar le M²  en face du 149"
+    ],
+    "description": "rocade lalambaovao, 850 m2, pret a batir, 350 000 Ar le M²  en face du 149"
+  },
+  {
+    "id": "terrain_156",
+    "title": "Terrain Ambohijanaka",
+    "type": "terrain",
+    "location": "Ambohijanaka",
+    "price": 10000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohijanaka 6 hectares 10 000 Ar le m²"
+    ],
+    "description": "Ambohijanaka 6 hectares 10 000 Ar le m²"
+  },
+  {
+    "id": "terrain_157",
+    "title": "Terrain Ambohijanaka",
+    "type": "terrain",
+    "location": "Ambohijanaka",
+    "price": 10000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohijanaka 6 hectares 10 000 Ar le m²"
+    ],
+    "description": "Ambohijanaka 6 hectares 10 000 Ar le m²"
+  },
+  {
+    "id": "terrain_158",
+    "title": "Terrain Manjakandrina",
+    "type": "terrain",
+    "location": "Manjakandrina",
+    "price": 5000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Manjakandrina 5 hectares 5 000 Ar le m²"
+    ],
+    "description": "Manjakandrina 5 hectares 5 000 Ar le m²"
+  },
+  {
+    "id": "terrain_159",
+    "title": "Terrain Ambohidratrimo",
+    "type": "terrain",
+    "location": "Ambohidratrimo",
+    "price": 40000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohidratrimo 5ha, 40 000 Ar le M²  à coté l'hopytal Anjanamasina"
+    ],
+    "description": "Ambohidratrimo 5ha, 40 000 Ar le M²  à coté l'hopytal Anjanamasina"
+  },
+  {
+    "id": "terrain_160",
+    "title": "Terrain Ambatofotsy",
+    "type": "terrain",
+    "location": "Ambatofotsy",
+    "price": 8000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambatofotsy, 20 hectares,8000 Ar le m²,  3 km RN7, futur quartier résidentiel"
+    ],
+    "description": "Ambatofotsy, 20 hectares,8000 Ar le m²,  3 km RN7, futur quartier résidentiel"
+  },
+  {
+    "id": "terrain_161",
+    "title": "Terrain Ambohijanaka",
+    "type": "terrain",
+    "location": "Ambohijanaka",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohijanaka, 22 hectares, 20 000 ar le m2 cadastré (8 km bypass)"
+    ],
+    "description": "Ambohijanaka, 22 hectares, 20 000 ar le m2 cadastré (8 km bypass)"
+  },
+  {
+    "id": "terrain_162",
+    "title": "Terrain Sabotsy",
+    "type": "terrain",
+    "location": "Sabotsy",
+    "price": 220000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Sabotsy namehana centre ville 900 m², 220 000 Ar le m², T-B"
+    ],
+    "description": "Sabotsy namehana centre ville 900 m², 220 000 Ar le m², T-B"
+  },
+  {
+    "id": "terrain_163",
+    "title": "Terrain Antanambao",
+    "type": "terrain",
+    "location": "Antanambao",
+    "price": 30000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Antanambao 1 km Terminus Taxi brousse RN3, 10 Hectares 38, 30 000 Ar le m² Titré borné"
+    ],
+    "description": "Antanambao 1 km Terminus Taxi brousse RN3, 10 Hectares 38, 30 000 Ar le m² Titré borné"
+  },
+  {
+    "id": "terrain_164",
+    "title": "Terrain Imerkasina",
+    "type": "terrain",
+    "location": "Imerkasina",
+    "price": 55000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Imerkasina 26 hectares 55 000 ar le m² morcelable"
+    ],
+    "description": "Imerkasina 26 hectares 55 000 ar le m² morcelable"
+  },
+  {
+    "id": "terrain_165",
+    "title": "Terrain Ambatobe",
+    "type": "terrain",
+    "location": "Ambatobe",
+    "price": 280000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambatobe leader price 2500 m², 280 000 Ar le m2"
+    ],
+    "description": "Ambatobe leader price 2500 m², 280 000 Ar le m2"
+  },
+  {
+    "id": "terrain_166",
+    "title": "Terrain Ambatobe",
+    "type": "terrain",
+    "location": "Ambatobe",
+    "price": 2450000000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambatobe lycée français 500 m2 450 000 000 ar le m²"
+    ],
+    "description": "Ambatobe lycée français 500 m2 450 000 000 ar le m²"
+  },
+  {
+    "id": "terrain_167",
+    "title": "Terrain Alakamisy",
+    "type": "terrain",
+    "location": "Alakamisy",
+    "price": 70000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alakamisy Anosiala Hopitale,500 m²,70 000 Ar,B-R, T-B."
+    ],
+    "description": "Alakamisy Anosiala Hopitale,500 m²,70 000 Ar,B-R, T-B."
+  },
+  {
+    "id": "terrain_168",
+    "title": "Terrain Antanamabao-Ambohitrabiby",
+    "type": "terrain",
+    "location": "Antanamabao-Ambohitrabiby",
+    "price": 30000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Antanamabao-Ambohitrabiby, 1 Hectares 3805,30 000 Ar le m², T-B, Deuxiéme plan"
+    ],
+    "description": "Antanamabao-Ambohitrabiby, 1 Hectares 3805,30 000 Ar le m², T-B, Deuxiéme plan"
+  },
+  {
+    "id": "terrain_169",
+    "title": "Terrain Anosiala",
+    "type": "terrain",
+    "location": "Anosiala",
+    "price": 50000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Anosiala Alakamisy, 3300 m², 50 000 Ar le m², 1km RN4,acces, cadastré."
+    ],
+    "description": "Anosiala Alakamisy, 3300 m², 50 000 Ar le m², 1km RN4,acces, cadastré."
+  },
+  {
+    "id": "terrain_170",
+    "title": "Terrain Alakamisy",
+    "type": "terrain",
+    "location": "Alakamisy",
+    "price": 60000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alakamisy Ambohindratrimo,800 m², 60 000 Ar le m² à 2 km marché,face total"
+    ],
+    "description": "Alakamisy Ambohindratrimo,800 m², 60 000 Ar le m² à 2 km marché,face total"
+  },
+  {
+    "id": "terrain_171",
+    "title": "Terrain Analamahitsy",
+    "type": "terrain",
+    "location": "Analamahitsy",
+    "price": 2200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Analamahitsy, 400 M²,2 200 000 Ar B-R"
+    ],
+    "description": "Analamahitsy, 400 M²,2 200 000 Ar B-R"
+  },
+  {
+    "id": "terrain_172",
+    "title": "Terrain route",
+    "type": "terrain",
+    "location": "route",
+    "price": 800000000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "route de Nanisana, Villa,sur terrains de 882 m², 800 000 000 Ar,1 living, 4 chambre"
+    ],
+    "description": "route de Nanisana, Villa,sur terrains de 882 m², 800 000 000 Ar,1 living, 4 chambre"
+  },
+  {
+    "id": "terrain_173",
+    "title": "Terrain SOAVIMASOANDRO",
+    "type": "terrain",
+    "location": "SOAVIMASOANDRO",
+    "price": 200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "SOAVIMASOANDRO, villa sur terrains de 3600 m²,200 000 Ar le m²,500 m de Bazar Auto (Route du Pape)"
+    ],
+    "description": "SOAVIMASOANDRO, villa sur terrains de 3600 m²,200 000 Ar le m²,500 m de Bazar Auto (Route du Pape)"
+  },
+  {
+    "id": "terrain_174",
+    "title": "Terrain Behintsy",
+    "type": "terrain",
+    "location": "Behintsy",
+    "price": 65000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Behintsy Ambohimangakely 21 hectares, 65 000 ar le m2"
+    ],
+    "description": "Behintsy Ambohimangakely 21 hectares, 65 000 ar le m2"
+  },
+  {
+    "id": "terrain_175",
+    "title": "Terrain Ambohianambola",
+    "type": "terrain",
+    "location": "Ambohianambola",
+    "price": 30264,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohianambola 19 hectares 30 264 ar le m2"
+    ],
+    "description": "Ambohianambola 19 hectares 30 264 ar le m2"
+  },
+  {
+    "id": "terrain_176",
+    "title": "Terrain Imerkasinina",
+    "type": "terrain",
+    "location": "Imerkasinina",
+    "price": 20000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Imerkasinina capucin 60 hectares 20 000 ar le m2 morcelable"
+    ],
+    "description": "Imerkasinina capucin 60 hectares 20 000 ar le m2 morcelable"
+  },
+  {
+    "id": "terrain_178",
+    "title": "Terrain Ivandry",
+    "type": "terrain",
+    "location": "Ivandry",
+    "price": 600000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ivandry, 1500 m², 600 000 Ar le m², T-B, clôturé,accès"
+    ],
+    "description": "Ivandry, 1500 m², 600 000 Ar le m², T-B, clôturé,accès"
+  },
+  {
+    "id": "terrain_179",
+    "title": "Terrain Alarbia",
+    "type": "terrain",
+    "location": "Alarbia",
+    "price": 600000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Alarbia proche du stade, 4000 m², 600 000 Ar le m², accès"
+    ],
+    "description": "Alarbia proche du stade, 4000 m², 600 000 Ar le m², accès"
+  },
+  {
+    "id": "terrain_180",
+    "title": "Terrain Ivandry",
+    "type": "terrain",
+    "location": "Ivandry",
+    "price": 2800000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ivandry Jovena Assist, 4200 m², 2 800 000 Ar le m², B-R, T-B"
+    ],
+    "description": "Ivandry Jovena Assist, 4200 m², 2 800 000 Ar le m², B-R, T-B"
+  },
+  {
+    "id": "terrain_181",
+    "title": "Terrain By",
+    "type": "terrain",
+    "location": "By",
+    "price": 350000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "By pass mada hotel  10 000 m² (1 hectares) premier plan bord de route, 350 000 Ar le m²"
+    ],
+    "description": "By pass mada hotel  10 000 m² (1 hectares) premier plan bord de route, 350 000 Ar le m²"
+  },
+  {
+    "id": "terrain_182",
+    "title": "Terrain Ilafy",
+    "type": "terrain",
+    "location": "Ilafy",
+    "price": 90000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ilafy Panorramique, 7000 m², 90 000 Ar le m², B-R pavé"
+    ],
+    "description": "Ilafy Panorramique, 7000 m², 90 000 Ar le m², B-R pavé"
+  },
+  {
+    "id": "terrain_183",
+    "title": "Terrain Ilafy",
+    "type": "terrain",
+    "location": "Ilafy",
+    "price": 120000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ilafy panoramique, 2 hectares, 120 000 Ar le m², B-R pavé"
+    ],
+    "description": "Ilafy panoramique, 2 hectares, 120 000 Ar le m², B-R pavé"
+  },
+  {
+    "id": "terrain_184",
+    "title": "Terrain Ambatomirahavavy",
+    "type": "terrain",
+    "location": "Ambatomirahavavy",
+    "price": 12500,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambatomirahavavy, 75 hectares, 12 500 Ar le m², près de le terrain présidentielles"
+    ],
+    "description": "Ambatomirahavavy, 75 hectares, 12 500 Ar le m², près de le terrain présidentielles"
+  },
+  {
+    "id": "terrain_185",
+    "title": "Terrain Betsizaraina",
+    "type": "terrain",
+    "location": "Betsizaraina",
+    "price": 30000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Betsizaraina, rotonde, 25 hectares, 30 000 Ar le m² plat vu panoramique"
+    ],
+    "description": "Betsizaraina, rotonde, 25 hectares, 30 000 Ar le m² plat vu panoramique"
+  },
+  {
+    "id": "terrain_186",
+    "title": "Terrain Bypass",
+    "type": "terrain",
+    "location": "Bypass",
+    "price": 230000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Bypass 1600 m², 230 000 Ar le m²"
+    ],
+    "description": "Bypass 1600 m², 230 000 Ar le m²"
+  },
+  {
+    "id": "terrain_187",
+    "title": "Terrain Ampefiloha",
+    "type": "terrain",
+    "location": "Ampefiloha",
+    "price": 1800000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ampefiloha derrière Cnaps, 1500 m², 1 800 000 Ar le m²,  Titre Borne, bord de route"
+    ],
+    "description": "Ampefiloha derrière Cnaps, 1500 m², 1 800 000 Ar le m²,  Titre Borne, bord de route"
+  },
+  {
+    "id": "terrain_188",
+    "title": "Terrain By-pass",
+    "type": "terrain",
+    "location": "By-pass",
+    "price": 180000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "By-pass mahabo andoharofotsys, 2500 m², 180 000 Ar le m²,  Titre Borne, troisième plan"
+    ],
+    "description": "By-pass mahabo andoharofotsys, 2500 m², 180 000 Ar le m²,  Titre Borne, troisième plan"
+  },
+  {
+    "id": "terrain_189",
+    "title": "Terrain Masindray",
+    "type": "terrain",
+    "location": "Masindray",
+    "price": 0,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Masindray proche bateau beatch 5 hectares  (P-B/T-B) bord de route 40.000 ar/m²"
+    ],
+    "description": "Masindray proche bateau beatch 5 hectares  (P-B/T-B) bord de route 40.000 ar/m²"
+  },
+  {
+    "id": "terrain_190",
+    "title": "Terrain By",
+    "type": "terrain",
+    "location": "By",
+    "price": 200000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "By¨Pass prêt shell : 1 Ha , deuxiéme plan Titré borné 200 000 Ar/M²"
+    ],
+    "description": "By¨Pass prêt shell : 1 Ha , deuxiéme plan Titré borné 200 000 Ar/M²"
+  },
+  {
+    "id": "terrain_191",
+    "title": "Terrain Ankasobe",
+    "type": "terrain",
+    "location": "Ankasobe",
+    "price": 2000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ankasobe  Rn4 160 hectares à 2000 Ar le m²"
+    ],
+    "description": "Ankasobe  Rn4 160 hectares à 2000 Ar le m²"
+  },
+  {
+    "id": "terrain_192",
+    "title": "Terrain Anjaro",
+    "type": "terrain",
+    "location": "Anjaro",
+    "price": 2000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Anjaro 700 hectares 2000 Ar le m²"
+    ],
+    "description": "Anjaro 700 hectares 2000 Ar le m²"
+  },
+  {
+    "id": "terrain_193",
+    "title": "Terrain Moramanga",
+    "type": "terrain",
+    "location": "Moramanga",
+    "price": 2500,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Moramanga 800 hectares 2500 Ar le m²"
+    ],
+    "description": "Moramanga 800 hectares 2500 Ar le m²"
+  },
+  {
+    "id": "terrain_194",
+    "title": "Terrain Moramanga",
+    "type": "terrain",
+    "location": "Moramanga",
+    "price": 2500,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Moramanga 600 hectares 2500 Ar le m²"
+    ],
+    "description": "Moramanga 600 hectares 2500 Ar le m²"
+  },
+  {
+    "id": "terrain_195",
+    "title": "Terrain Moramanga",
+    "type": "terrain",
+    "location": "Moramanga",
+    "price": 500,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Moramanga 6000 hectares 500 Ar le m²"
+    ],
+    "description": "Moramanga 6000 hectares 500 Ar le m²"
+  },
+  {
+    "id": "terrain_196",
+    "title": "Terrain Ambohimandroso",
+    "type": "terrain",
+    "location": "Ambohimandroso",
+    "price": 5000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambohimandroso 150 hectares 5000 Ar le m²"
+    ],
+    "description": "Ambohimandroso 150 hectares 5000 Ar le m²"
+  },
+  {
+    "id": "terrain_197",
+    "title": "Terrain Andranomanelatra",
+    "type": "terrain",
+    "location": "Andranomanelatra",
+    "price": 2500,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Andranomanelatra 300 hectares 2500 Ar le m²"
+    ],
+    "description": "Andranomanelatra 300 hectares 2500 Ar le m²"
+  },
+  {
+    "id": "terrain_198",
+    "title": "Terrain Imeritsiatosika",
+    "type": "terrain",
+    "location": "Imeritsiatosika",
+    "price": 8000,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Imeritsiatosika 150 hectares 8000 Ar le m²"
+    ],
+    "description": "Imeritsiatosika 150 hectares 8000 Ar le m²"
+  },
+  {
+    "id": "terrain_199",
+    "title": "Terrain Analavory",
+    "type": "terrain",
+    "location": "Analavory",
+    "price": 2800,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Analavory 400 hectares 2800 Ar le m²"
+    ],
+    "description": "Analavory 400 hectares 2800 Ar le m²"
+  },
+  {
+    "id": "terrain_200",
+    "title": "Terrain Ambatolampy",
+    "type": "terrain",
+    "location": "Ambatolampy",
+    "price": 2430,
+    "surface": 0,
+    "image": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=800",
+    "features": [
+      "Ambatolampy RN7 100 hectares 2430 Ar le m²"
+    ],
+    "description": "Ambatolampy RN7 100 hectares 2430 Ar le m²"
+  }
+]

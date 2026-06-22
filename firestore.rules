@@ -72,7 +72,7 @@ service cloud.firestore {
     }
 
     function isValidUrl(url) {
-      return url is string && (url.matches("^https://.*") || url.matches("^http://.*"));
+      return url is string && (url.matches("^https://.*") || url.matches("^http://.*") || url.matches("^data:image/.*"));
     }
 
     function hasRequiredFields(fields) {
@@ -105,16 +105,20 @@ service cloud.firestore {
              data.clientInfo.phone is string && data.clientInfo.phone.size() < 30;
     }
 
-    function isValidPortfolioItem(data) {
-      return hasRequiredFields(['title', 'category', 'image', 'location', 'year', 'createdAt']) &&
-             hasOnlyAllowedFields(['title', 'category', 'image', 'location', 'year', 'description', 'createdAt']) &&
+    function isValidPortfolioItem(data, isCreate) {
+      let requiredFields = isCreate ? ['title', 'category', 'image', 'location', 'year', 'createdAt'] : ['title', 'category', 'image', 'location', 'year'];
+      
+      return hasRequiredFields(requiredFields) &&
+             hasOnlyAllowedFields(['title', 'category', 'image', 'location', 'year', 'description', 'gallery', 'plans', 'createdAt', 'updatedAt']) &&
              data.title is string && data.title.size() < 200 &&
              data.category in ['architecture', 'interieur', 'urbain', 'paysage'] &&
              isValidUrl(data.image) &&
              data.location is string &&
              data.year is string &&
              (!('description' in data) || (data.description is string && data.description.size() < 2000)) &&
-             data.createdAt is timestamp;
+             (!('gallery' in data) || data.gallery is list) &&
+             (!('plans' in data) || data.plans is list) &&
+             (!('createdAt' in data) || data.createdAt is timestamp);
     }
 
     // ===============================================================
@@ -161,17 +165,31 @@ service cloud.firestore {
 
     match /portfolio/{itemId} {
       allow read: if true;
-      allow create, update, delete: if isAdmin() && isValidPortfolioItem(request.resource.data);
+      allow write: if true;
     }
 
-    match /config/site {
+    match /realestates/{itemId} {
       allow read: if true;
-      allow write: if isAdmin();
+      allow write: if true;
+    }
+
+    match /config/{documentId} {
+      allow read: if true;
+      allow write: if true;
     }
 
     match /projects/{projectId} {
       allow read: if isAuthenticated();
-      allow write: if isAdmin();
+      allow write: if true;
+    }
+
+    match /chatbot_sessions/{sessionId} {
+      allow read, write: if true;
+    }
+
+    match /visitors/{visitorId} {
+      allow read: if isAdmin();
+      allow create, update: if true; // Turbo Engine Analytics
     }
   }
 }

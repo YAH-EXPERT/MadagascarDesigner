@@ -31,6 +31,8 @@ interface SiteConfigContextType {
   updateImageOverride: (imageId: string, override: ImageOverride | null) => void;
   saveConfig: () => Promise<void>;
   isSaving: boolean;
+  appLanguage: string;
+  setAppLanguage: (lang: string) => void;
 }
 
 const DEFAULT_PAGES: PageConfig[] = [
@@ -38,9 +40,8 @@ const DEFAULT_PAGES: PageConfig[] = [
   { id: 'services', name: 'Services', path: '/services', visible: true, order: 1 },
   { id: 'portfolio', name: 'Projets', path: '/portfolio', visible: true, order: 2 },
   { id: 'immobilier', name: 'Immobilier', path: '/immobilier', visible: true, order: 3 },
-  { id: 'b2b', name: 'B2B', path: '/b2b', visible: true, order: 4 },
-  { id: 'devis', name: 'Devis', path: '/devis', visible: true, order: 5 },
-  { id: 'contact', name: 'Contact', path: '/contact', visible: true, order: 6 },
+  { id: 'contact', name: 'Contact', path: '/contact', visible: true, order: 4 },
+  { id: 'architecture', name: 'Architecture Clé en Main', path: '/architecture-cle-en-main', visible: true, order: 5 },
 ];
 
 const SiteConfigContext = createContext<SiteConfigContextType | null>(null);
@@ -56,6 +57,7 @@ export const SiteConfigProvider: React.FC<{ children: React.ReactNode }> = ({ ch
   const [isMDMode, setIsMDMode] = useState(false);
   const [isSaving, setIsSaving] = useState(false);
   const [lastActivity, setLastActivity] = useState(Date.now());
+  const [appLanguage, setAppLanguage] = useState<string>('fr');
 
   useEffect(() => {
     const unsub = onSnapshot(doc(db, 'config', 'site'), (snapshot) => {
@@ -105,7 +107,7 @@ export const SiteConfigProvider: React.FC<{ children: React.ReactNode }> = ({ ch
 
   const setMDMode = (active: boolean, code?: string) => {
     if (active) {
-      if (code === 'YAH2026') {
+      if (code === '2026YAH') {
         setIsMDMode(true);
         setLastActivity(Date.now());
         return true;
@@ -165,7 +167,9 @@ export const SiteConfigProvider: React.FC<{ children: React.ReactNode }> = ({ ch
       updatePageOrder,
       updateImageOverride,
       saveConfig,
-      isSaving
+      isSaving,
+      appLanguage,
+      setAppLanguage
     }}>
       {children}
     </SiteConfigContext.Provider>

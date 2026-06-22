@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { Handshake, Building2, TrendingUp, ShieldCheck, ArrowRight, CheckCircle2, Mail, Phone, Globe } from 'lucide-react';
 import { Link } from 'react-router-dom';
+import { SmartImage } from '../components/SmartImage';
 
 const benefits = [
   {
@@ -72,11 +73,11 @@ export default function B2B() {
           <div className="w-full lg:w-1/2 relative overflow-hidden lg:overflow-visible">
             <div className="absolute -inset-4 bg-brand-green/10 rounded-[40px] rotate-3"></div>
             <div className="relative rounded-[40px] overflow-hidden shadow-2xl h-[500px]">
-              <img 
-                src="https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=crop&q=80&w=1200" 
+              <SmartImage 
+                id="b2b-image"
+                src="https://images.unsplash.com/photo-1503387837-b154d5074bd2?auto=format&fit=crop&q=80&w=1200"
                 alt="B2B Meeting" 
                 className="w-full h-full object-cover"
-                referrerPolicy="no-referrer"
               />
             </div>
           </div>

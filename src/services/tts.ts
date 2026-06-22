@@ -1,12 +1,13 @@
 import { GoogleGenAI, Modality } from "@google/genai";
+import { apiStatus } from "./api-status";
 
 let aiInstance: GoogleGenAI | null = null;
 
 function getAIInstance() {
   if (!aiInstance) {
     const apiKey = process.env.GEMINI_API_KEY;
-    if (apiKey) {
-      aiInstance = new GoogleGenAI({ apiKey, fetch: window.fetch.bind(window) });
+    if (apiKey && apiKey.length > 5) {
+      aiInstance = new GoogleGenAI({ apiKey });
     }
   }
   return aiInstance;
@@ -68,28 +69,21 @@ const saveToCache = async (key: string, blob: Blob) => {
   }
 };
 
-// Fallback to browser-native TTS
-const browserFallback = (text: string): Promise<string> => {
-  return new Promise((resolve, reject) => {
+// Fallback to browser-native TTS with high-quality voice selection
+const browserFallback = (text: string, language: string = 'fr'): Promise<string> => {
+  return new Promise((resolve) => {
     if (!window.speechSynthesis) {
-      reject(new Error("Browser TTS not supported"));
+      resolve("browser-tts-fallback");
       return;
     }
 
-    const utterance = new SpeechSynthesisUtterance(text);
-    utterance.lang = 'fr-FR'; // Default to French
-    utterance.rate = 0.9; // Slightly slower for clarity
-    utterance.pitch = 1.0;
-
-    // We can't easily get a URL for browser TTS, so we'll return a special string
-    // that the component can handle, or just resolve immediately.
-    // However, the current architecture expects a URL.
-    // Let's try to find a way to make it work or just resolve a dummy URL.
+    // We can't return a URL for browser TTS, so we handle it in the component
+    // but we can pre-configure the utterance here if needed or just signal fallback
     resolve("browser-tts-fallback");
   });
 };
 
-export async function generateSpeech(text: string, voice: 'Kore' | 'Puck' | 'Charon' | 'Fenrir' | 'Zephyr' = 'Kore', retries = 3): Promise<string> {
+export async function generateSpeech(text: string, voice: 'Kore' | 'Puck' | 'Charon' | 'Fenrir' | 'Zephyr' = 'Zephyr', retries = 3): Promise<string> {
   const cacheKey = `${voice}:${text}`;
   
   // Check persistent cache first
@@ -99,16 +93,16 @@ export async function generateSpeech(text: string, voice: 'Kore' | 'Puck' | 'Cha
   }
 
   const ai = getAIInstance();
-  if (!ai) {
-    console.warn("GEMINI_API_KEY is not configured. Falling back to browser TTS.");
+  if (!ai || !navigator.onLine || !apiStatus.isTtsApiHealthy) {
+    if (!ai) console.warn("GEMINI_API_KEY is not configured. Falling back to browser TTS.");
     return "browser-tts-fallback";
   }
 
   for (let attempt = 0; attempt <= retries; attempt++) {
     try {
       const response = await ai.models.generateContent({
-        model: "gemini-2.5-flash-preview-tts",
-        contents: [{ parts: [{ text: text }] }],
+        model: "gemini-3.1-flash-tts-preview",
+        contents: [{ parts: [{ text: `Tu es un assistant vocal ultra expressif. Lis la phrase suivante en ajoutant des intonations très naturelles, de légères pauses, peut-être de très légers souffles ou petits rires discrets si le contexte s'y prête. Text: ${text}` }] }],
         config: {
           responseModalities: [Modality.AUDIO],
           speechConfig: {
@@ -150,7 +144,9 @@ export async function generateSpeech(text: string, voice: 'Kore' | 'Puck' | 'Cha
       }
       throw new Error("No audio data");
     } catch (error: any) {
-      const isQuotaError = error?.message?.includes('429') || error?.message?.includes('RESOURCE_EXHAUSTED') || error?.message?.includes('QUOTA');
+      const eMsg = error?.message || String(error);
+      const isQuotaError = eMsg.includes('429') || eMsg.includes('RESOURCE_EXHAUSTED') || eMsg.includes('QUOTA');
+      const isAuthError = eMsg.includes('400') || eMsg.includes('API_KEY_INVALID') || eMsg.includes('403') || eMsg.includes('API key not valid') || eMsg.includes('404') || eMsg.includes('NOT_FOUND');
       
       if (isQuotaError && attempt < retries) {
         // Exponential backoff: 2s, 4s, 8s...
@@ -160,11 +156,13 @@ export async function generateSpeech(text: string, voice: 'Kore' | 'Puck' | 'Cha
         continue;
       }
 
-      if (isQuotaError) {
-        console.warn("Gemini TTS Quota exceeded, falling back to browser TTS.");
-        return "browser-tts-fallback";
+      if (isAuthError || isQuotaError) {
+         apiStatus.markTtsAsFailed();
       }
-      throw error;
+
+      // If it's an auth error or quota error (or any other failure), fallback gracefully
+      console.warn(`Gemini TTS failed (${eMsg}), falling back to browser TTS.`);
+      return "browser-tts-fallback";
     }
   }
   return "browser-tts-fallback";
